@@ -1,10 +1,13 @@
 # Tesco Bean Value Toilet League
-Generated at: 2022-08-04 13:59:19
+Generated at: 2022-08-04 17:40:30
 
 GW: 0
+## GW Highlights:
+## League Template:
 ## League Table:
 | Team Name | Manager | Total Score |
 | --- | --- | --- |
+| A.Ramsdale Winton FC | Matt Pollard | 0 |
 | Lingardium Leviosa | Daniel Cornwall | 0 |
 | Partey Time | Joel Currie | 0 |
 | I love fantasy fc | Millie Groom | 0 |
