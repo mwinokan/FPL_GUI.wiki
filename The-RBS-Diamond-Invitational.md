@@ -1,5 +1,5 @@
 # The RBS Diamond Invitational
-Generated at: 2022-08-04 20:58:26
+Generated at: 2022-08-04 20:59:55
 
 GW: 0
 ## GW Highlights:
