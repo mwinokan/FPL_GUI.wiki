@@ -1,5 +1,5 @@
 # Tesco Bean Value Toilet League
-Generated at: 2022-08-04 17:52:11
+Generated at: 2022-08-04 20:52:38
 
 GW: 0
 ## GW Highlights:
@@ -7,6 +7,8 @@ GW: 0
 ## League Table:
 | Team Name | Manager | Total Score |
 | --- | --- | --- |
+| Space Stallions | Jacob Slater | 0 |
+| Sam | Sam Collins | 0 |
 | A.Ramsdale Winton FC | Matt Pollard | 0 |
 | Lingardium Leviosa | Daniel Cornwall | 0 |
 | Partey Time | Joel Currie | 0 |
