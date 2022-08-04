@@ -1,1 +1,1 @@
-Welcome to Max's FPL_GUI Wiki!
+# Max's FPL GUI
