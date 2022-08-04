@@ -1,8 +1,8 @@
 # Tesco Bean Value Toilet League
-Generated at: 2022-08-04 13:58:34
+Generated at: 2022-08-04 13:59:19
+
 GW: 0
 ## League Table:
-| --- | --- | --- |
 | Team Name | Manager | Total Score |
 | --- | --- | --- |
 | Lingardium Leviosa | Daniel Cornwall | 0 |
@@ -51,6 +51,5 @@ GW: 0
 | Declan Couscous | Harry Moschetti | 0 |
 | 360 No Pope | Horatio Turner | 0 |
 | Benanarahma | Ethan Barker | 0 |
-| --- | --- | --- |
 ### Managers:
 ### Graphs:
