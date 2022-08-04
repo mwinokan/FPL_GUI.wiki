@@ -1,5 +1,5 @@
 # Tesco Bean Value Toilet League
-Generated at: 2022-08-04 20:55:05
+Generated at: 2022-08-04 20:57:37
 
 GW: 0
 ## GW Highlights:
@@ -58,3 +58,4 @@ GW: 0
 | Benanarahma | Ethan Barker | 0 |
 ### Managers:
 ### Graphs:
+[[https://github.com/mwinokan/FPL_GUI/images/None|alt=graph_past_rank]]
