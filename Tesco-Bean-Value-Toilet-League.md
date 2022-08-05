@@ -1,12 +1,12 @@
 # Tesco Bean Value Toilet League
-Generated at: 2022-08-05 10:58:10
+Generated at: 2022-08-05 10:58:56
 
 GW: 0
 ## GW Highlights:
 ## League Template:
 ## League Table:
 | League Rank | Team Name | Manager | Total Score | GW0 Score | Current Rank |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | 1 | [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/history) | [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 0 | 0 |
 | 2 | [Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/history) | [Patrick Fitzgerald](https://fantasy.premierleague.com/entry/1242439/history) | 0 | 0 |
 | 3 | [Space Stallions](https://fantasy.premierleague.com/entry/6479093/history) | [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history) | 0 | 0 |

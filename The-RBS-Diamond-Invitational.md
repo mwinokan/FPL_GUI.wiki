@@ -1,12 +1,12 @@
 # The RBS Diamond Invitational
-Generated at: 2022-08-05 10:58:10
+Generated at: 2022-08-05 10:58:56
 
 GW: 0
 ## GW Highlights:
 ## League Template:
 ## League Table:
 | League Rank | Team Name | Manager | Total Score | GW0 Score | Current Rank |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | 1 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/history) | [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 0 | 0 |
 | 2 | [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/history) | [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 0 | 0 |
 | 3 | [360 No Pope](https://fantasy.premierleague.com/entry/123660/history) | [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 0 | 0 |
