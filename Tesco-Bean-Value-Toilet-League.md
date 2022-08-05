@@ -4,18 +4,21 @@
 * Son (8.2%)
 * Haaland (8.2%)
 ### Most popular goalkeepers
-### Most popular defenders
 * Ward (38.8%)
 * Mendy (20.4%)
 * Ramsdale (16.3%)
-### Most popular midfielders
+### Most popular defenders
 * Alexander-Arnold (71.4%)
 * Cancelo (53.1%)
 * N.Williams (36.7%)
-### Most popular forwards
+### Most popular midfielders
 * Salah (67.3%)
 * Andreas (36.7%)
 * Martinelli (30.6%)
+### Most popular forwards
+* Jesus (71.4%)
+* Haaland (46.9%)
+* Kane (30.6%)
 ## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,5 +73,5 @@
 | 49 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 30.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 20:48:49, (GW1)
+Accurate as of 2022-08-05 20:49:57, (GW1)
 

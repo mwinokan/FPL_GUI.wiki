@@ -4,18 +4,21 @@
 * Son (10.0%)
 * Jesus (10.0%)
 ### Most popular goalkeepers
-### Most popular defenders
 * Ward (70.0%)
 * Ederson (40.0%)
 * Sánchez (20.0%)
-### Most popular midfielders
+### Most popular defenders
 * James (100.0%)
 * Alexander-Arnold (80.0%)
 * Cancelo (80.0%)
-### Most popular forwards
+### Most popular midfielders
 * Salah (90.0%)
 * Andreas (80.0%)
 * Martinelli (50.0%)
+### Most popular forwards
+* Jesus (100.0%)
+* Kane (40.0%)
+* Plange (30.0%)
 ## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -31,5 +34,5 @@
 | 10 | [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 28.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 20:48:49, (GW1)
+Accurate as of 2022-08-05 20:49:57, (GW1)
 
