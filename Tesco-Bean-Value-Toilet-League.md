@@ -1,19 +1,25 @@
-## League Table:
+## League Template:
+### Most popular Captains
+* Salah (53.1%)* Son (8.2%)* Haaland (8.2%)### Most popular goalkeepers
+### Most popular defenders
+* Ward (38.8%)* Mendy (20.4%)* Ramsdale (16.3%)### Most popular midfielders
+* Alexander-Arnold (71.4%)* Cancelo (53.1%)* N.Williams (36.7%)### Most popular forwards
+* Salah (67.3%)* Andreas (36.7%)* Martinelli (30.6%)## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [The Gyaldem Did](https://fantasy.premierleague.com/entry/7801620/event/1)| [Harry Wilkinson](https://fantasy.premierleague.com/entry/7801620/history) | 0 | None | Darwin, 9.0 (0) | 0/11 | 0 | 10.6% |
 | 2 | [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1)| [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history) | 0 | None | De Bruyne, 12.0 (0) | 0/11 | 0 | 15.6% |
 | 3 | [Pegs11](https://fantasy.premierleague.com/entry/7682086/event/1)| [Liam Pegler](https://fantasy.premierleague.com/entry/7682086/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 22.1% |
 | 4 | [Rubber Digne Rapids](https://fantasy.premierleague.com/entry/2334854/event/1)| [Adam Fenton](https://fantasy.premierleague.com/entry/2334854/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 16.0% |
-| 5 | [swaggy’s bois](https://fantasy.premierleague.com/entry/7545553/event/1)| [Priam Ghatak](https://fantasy.premierleague.com/entry/7545553/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 21.0% |
+| 5 | [swaggy’s bois](https://fantasy.premierleague.com/entry/7545553/event/1)| [Priam Ghatak](https://fantasy.premierleague.com/entry/7545553/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 21.1% |
 | 6 | [Ur mum? 11/10, peng!](https://fantasy.premierleague.com/entry/1391450/event/1)| [Ryan Mugnier](https://fantasy.premierleague.com/entry/1391450/history) | 0 | None | Son, 12.0 (0) | 0/11 | 0 | 25.8% |
 | 7 | [FC Lokomotiv Margate](https://fantasy.premierleague.com/entry/4376362/event/1)| [Sam Watkins](https://fantasy.premierleague.com/entry/4376362/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 19.3% |
 | 8 | [Juicy Bois](https://fantasy.premierleague.com/entry/4237714/event/1)| [Andrew Troon](https://fantasy.premierleague.com/entry/4237714/history) | 0 | None | Darwin, 9.0 (0) | 0/11 | 0 | 25.7% |
 | 9 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 0 | None | Vardy, 9.5 (0) | 0/11 | 0 | 8.9% |
 | 10 | [Chicken Tackle](https://fantasy.premierleague.com/entry/7071106/event/1)| [Hannah Beaumont](https://fantasy.premierleague.com/entry/7071106/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 26.0% |
 | 11 | [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/event/1)| [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 0 | None | Haaland, 11.5 (0) | 0/11 | 0 | 19.1% |
-| 12 | [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1)| [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 0 | None | Haaland, 11.5 (0) | 0/11 | 0 | 18.0% |
-| 13 | [Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/event/1)| [Patrick Fitzgerald](https://fantasy.premierleague.com/entry/1242439/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 31.4% |
+| 12 | [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1)| [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 0 | None | Haaland, 11.5 (0) | 0/11 | 0 | 17.9% |
+| 13 | [Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/event/1)| [Patrick Fitzgerald](https://fantasy.premierleague.com/entry/1242439/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 31.3% |
 | 14 | [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1)| [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 17.7% |
 | 15 | [Sam](https://fantasy.premierleague.com/entry/6441720/event/1)| [Sam Collins](https://fantasy.premierleague.com/entry/6441720/history) | 0 | None | Jesus, 8.0 (1) | 0/11 | 0 | 30.8% |
 | 16 | [A.Ramsdale Winton FC](https://fantasy.premierleague.com/entry/6189476/event/1)| [Matt Pollard](https://fantasy.premierleague.com/entry/6189476/history) | 0 | None | Kane, 11.5 (0) | 0/11 | 0 | 29.3% |
@@ -26,7 +32,7 @@
 | 23 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 35.0% |
 | 24 | [Lingardium Leviosa](https://fantasy.premierleague.com/entry/1842396/event/1)| [James Leaper](https://fantasy.premierleague.com/entry/1842396/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 32.1% |
 | 25 | [French’s Fruitshoots](https://fantasy.premierleague.com/entry/669657/event/1)| [Matthew French](https://fantasy.premierleague.com/entry/669657/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 28.7% |
-| 26 | [Nowy Kleparz FC](https://fantasy.premierleague.com/entry/5292120/event/1)| [Adam Jekiel](https://fantasy.premierleague.com/entry/5292120/history) | 0 | None | Jesus, 8.0 (1) | 0/11 | 0 | 19.1% |
+| 26 | [Nowy Kleparz FC](https://fantasy.premierleague.com/entry/5292120/event/1)| [Adam Jekiel](https://fantasy.premierleague.com/entry/5292120/history) | 0 | None | Jesus, 8.0 (1) | 0/11 | 0 | 19.0% |
 | 27 | [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1)| [Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 25.2% |
 | 28 | [Baedegaard](https://fantasy.premierleague.com/entry/105722/event/1)| [Owen Wilmot](https://fantasy.premierleague.com/entry/105722/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 31.7% |
 | 29 | [Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1)| [Aldo Ventresca](https://fantasy.premierleague.com/entry/5250876/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 18.4% |
@@ -49,8 +55,8 @@
 | 46 | [Cheese fc](https://fantasy.premierleague.com/entry/748795/event/1)| [Edward Capper](https://fantasy.premierleague.com/entry/748795/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 16.4% |
 | 47 | [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 0 | None | Son, 12.0 (0) | 0/11 | 0 | 29.0% |
 | 48 | [whoop your kane diaz](https://fantasy.premierleague.com/entry/2312649/event/1)| [Matthew Phillips](https://fantasy.premierleague.com/entry/2312649/history) | 0 | None | Kane, 11.5 (0) | 0/11 | 0 | 19.0% |
-| 49 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 30.2% |
+| 49 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 30.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 20:19:37, (GW1)
+Accurate as of 2022-08-05 20:46:21, (GW1)
 
