@@ -64,5 +64,5 @@
 | 49 | [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history) | 0 | None | Havertz (0) | 0/11 | 0 | 8.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:14:52, (GW1)
+Accurate as of 2022-08-05 21:17:57, (GW1)
 
