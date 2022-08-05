@@ -53,5 +53,5 @@
 | 50 | [Quiequam & Carry On](https://fantasy.premierleague.com/entry/4542423/history)| [Reece Smith](https://fantasy.premierleague.com/entry/4542423/history) | N/A | N/A |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/TescoBeanValueToiletLeague_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 11:54:32, (GW0)
+Accurate as of 2022-08-05 12:13:55, (GW0)
 
