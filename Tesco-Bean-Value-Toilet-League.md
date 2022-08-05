@@ -53,5 +53,5 @@
 | 50 | [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/history)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 0 | 0 | None | None |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/TescoBeanValueToiletLeague_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 11:41:14, (GW0)
+Accurate as of 2022-08-05 11:42:55, (GW0)
 
