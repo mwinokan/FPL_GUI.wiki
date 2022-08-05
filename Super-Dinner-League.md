@@ -21,5 +21,5 @@
 | 6 | [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 0 | None | Kane (0) | 0/11 | 0 | 11.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:20:52, (GW1)
+Accurate as of 2022-08-05 21:22:18, (GW1)
 

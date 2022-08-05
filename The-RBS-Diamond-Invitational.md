@@ -19,11 +19,11 @@
 | 4 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | None | Salah (0) | 0/11 | 0 | 31.6% |
 | 5 | [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1)| [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 10 | None | Salah (0) | 0/11 | 0 | 32.9% |
 | 6 | [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 10 | None | Son (0) | 0/11 | 0 | 29.0% |
-| 7 | [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 10 | None | Jesus (2) | 0/11 | 0 | 26.9% |
+| 7 | [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 10 | None | Jesus (4) | 0/11 | 0 | 26.9% |
 | 8 | [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 5 | None | Salah (0) | 0/11 | 0 | 32.0% |
 | 9 | [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 5 | None | Salah (0) | 0/11 | 0 | 28.7% |
 | 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 2 | None | Salah (0) | 0/11 | 0 | 21.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:20:52, (GW1)
+Accurate as of 2022-08-05 21:22:18, (GW1)
 

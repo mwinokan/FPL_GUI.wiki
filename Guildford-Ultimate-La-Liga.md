@@ -28,7 +28,7 @@
 | 13 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 10 | None | Salah (0) | 0/11 | 0 | 23.8% |
 | 14 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 10 | None | Salah (0) | 0/11 | 0 | 30.1% |
 | 15 | [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1)| [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 9 | None | Antonio (0) | 0/11 | 0 | 16.3% |
-| 16 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | None | Jesus (2) | 0/11 | 0 | 16.8% |
+| 16 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | None | Jesus (4) | 0/11 | 0 | 16.8% |
 | 17 | [Fidler utd](https://fantasy.premierleague.com/entry/2516368/event/1)| [Jack Fidler](https://fantasy.premierleague.com/entry/2516368/history) | 9 | None | Son (0) | 0/11 | 0 | 21.2% |
 | 18 | [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 8 | None | Salah (0) | 0/11 | 0 | 19.8% |
 | 19 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 6 | None | Haaland (0) | 0/11 | 0 | 15.4% |
@@ -39,5 +39,5 @@
 | 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 0 | None | Haaland (0) | 0/11 | 0 | 22.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:20:52, (GW1)
+Accurate as of 2022-08-05 21:22:18, (GW1)
 

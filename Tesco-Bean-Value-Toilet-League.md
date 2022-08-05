@@ -13,9 +13,9 @@
 ## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/event/1)| [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 21 | None | Jesus (2) | 0/11 | 0 | 25.3% |
+| 1 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/event/1)| [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 21 | None | Jesus (4) | 0/11 | 0 | 25.3% |
 | 2 | [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1)| [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history) | 18 | None | Salah (0) | 0/11 | 0 | 17.7% |
-| 3 | [Sam](https://fantasy.premierleague.com/entry/6441720/event/1)| [Sam Collins](https://fantasy.premierleague.com/entry/6441720/history) | 18 | None | Jesus (2) | 0/11 | 0 | 30.8% |
+| 3 | [Sam](https://fantasy.premierleague.com/entry/6441720/event/1)| [Sam Collins](https://fantasy.premierleague.com/entry/6441720/history) | 18 | None | Jesus (4) | 0/11 | 0 | 30.8% |
 | 4 | [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1)| [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history) | 16 | None | De Bruyne (0) | 0/11 | 0 | 15.6% |
 | 5 | [ABCDE FC](https://fantasy.premierleague.com/entry/71985/event/1)| [Ben Pelling](https://fantasy.premierleague.com/entry/71985/history) | 16 | None | Salah (0) | 0/11 | 0 | 30.7% |
 | 6 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | None | Salah (0) | 0/11 | 0 | 33.1% |
@@ -36,8 +36,8 @@
 | 21 | [Game or Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1)| [Lauren Sloan](https://fantasy.premierleague.com/entry/4887593/history) | 8 | None | Salah (0) | 0/11 | 0 | 18.8% |
 | 22 | [Malt Shovel](https://fantasy.premierleague.com/entry/4620326/event/1)| [Jamie Gibbons](https://fantasy.premierleague.com/entry/4620326/history) | 8 | None | Son (0) | 0/11 | 0 | 22.9% |
 | 23 | [Lingardium Leviosa](https://fantasy.premierleague.com/entry/771614/event/1)| [Daniel Cornwall](https://fantasy.premierleague.com/entry/771614/history) | 7 | None | Salah (0) | 0/11 | 0 | 19.3% |
-| 24 | [Nowy Kleparz FC](https://fantasy.premierleague.com/entry/5292120/event/1)| [Adam Jekiel](https://fantasy.premierleague.com/entry/5292120/history) | 7 | None | Jesus (2) | 0/11 | 0 | 19.0% |
-| 25 | [The bestdiñho](https://fantasy.premierleague.com/entry/5150659/event/1)| [Colm Ryan](https://fantasy.premierleague.com/entry/5150659/history) | 7 | None | Jesus (2) | 0/11 | 0 | 20.6% |
+| 24 | [Nowy Kleparz FC](https://fantasy.premierleague.com/entry/5292120/event/1)| [Adam Jekiel](https://fantasy.premierleague.com/entry/5292120/history) | 7 | None | Jesus (4) | 0/11 | 0 | 19.0% |
+| 25 | [The bestdiñho](https://fantasy.premierleague.com/entry/5150659/event/1)| [Colm Ryan](https://fantasy.premierleague.com/entry/5150659/history) | 7 | None | Jesus (4) | 0/11 | 0 | 20.6% |
 | 26 | [Chicken Tackle](https://fantasy.premierleague.com/entry/7071106/event/1)| [Hannah Beaumont](https://fantasy.premierleague.com/entry/7071106/history) | 6 | None | Salah (0) | 0/11 | 0 | 26.0% |
 | 27 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 6 | None | Haaland (0) | 0/11 | 0 | 15.4% |
 | 28 | [The Gyaldem Did](https://fantasy.premierleague.com/entry/7801620/event/1)| [Harry Wilkinson](https://fantasy.premierleague.com/entry/7801620/history) | 5 | None | Darwin (0) | 0/11 | 0 | 10.6% |
@@ -64,5 +64,5 @@
 | 49 | [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history) | 0 | None | Havertz (0) | 0/11 | 0 | 8.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:20:52, (GW1)
+Accurate as of 2022-08-05 21:22:18, (GW1)
 
