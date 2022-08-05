@@ -26,5 +26,5 @@
 | 23 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/history)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | N/A | N/A |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/GuildfordUltimateLaLiga_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 12:53:36, (GW0)
+Accurate as of 2022-08-05 12:56:47, (GW0)
 

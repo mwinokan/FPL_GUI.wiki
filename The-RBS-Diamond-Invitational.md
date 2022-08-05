@@ -14,5 +14,5 @@
 | 11 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/history)| [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 2031 | 2509685 |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/TheRBSDiamondInvitational_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 12:53:36, (GW0)
+Accurate as of 2022-08-05 12:56:47, (GW0)
 

@@ -31,5 +31,5 @@
 | 28 | [it'll do](https://fantasy.premierleague.com/entry/4674530/history)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history) | 1658 | 6191671 |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/UltimateFPL_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 12:53:36, (GW0)
+Accurate as of 2022-08-05 12:56:47, (GW0)
 

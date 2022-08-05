@@ -9,5 +9,5 @@
 | 6 | [Kouliballing](https://fantasy.premierleague.com/entry/6563741/history)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 1626 | 6469367 |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/SuperDinnerLeague_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 12:53:36, (GW0)
+Accurate as of 2022-08-05 12:56:47, (GW0)
 
