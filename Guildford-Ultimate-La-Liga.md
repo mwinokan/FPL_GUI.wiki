@@ -49,5 +49,5 @@
 | 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 0 | None | Haaland (0) | 0/12 | 0 | 22.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 22:19:31, (GW1)
+Accurate as of 2022-08-05 22:22:06, (GW1)
 
