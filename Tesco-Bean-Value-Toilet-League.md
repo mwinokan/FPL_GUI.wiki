@@ -70,5 +70,5 @@
 | 49 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 0 | None | Salah, 13.0 (0) | 0/11 | 0 | 30.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 20:47:11, (GW1)
+Accurate as of 2022-08-05 20:48:49, (GW1)
 
