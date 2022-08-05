@@ -1,30 +1,43 @@
+### 🤓 GW1 Nerd (most template)
+[Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history)
+### 🎓 GW1 Innovator (Least Template Team)
+[Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history)
+## League Template:
+| Position | 1st | 2nd | 3rd |
+| --- | --- | --- | --- |
+| Captain | Salah (54.2%)| Haaland (16.7%)| Son (8.3%)|
+| Goalkeepers | Ward (41.7%)| Ramsdale (29.2%)| Ederson (16.7%)|
+| Defence | Alexander-Arnold (75.0%)| Cancelo (50.0%)| James (45.8%)|
+| Midfield | Salah (66.7%)| Andreas (54.2%)| Martinelli (37.5%)|
+| Forwards | Jesus (75.0%)| Haaland (45.8%)| Kane (25.0%)|
 ## League Table:
-| Position | Team Name | Manager | Last Season Score | Last Season Rank |
-| --- | --- | --- | --- | --- |
-| 1 | [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/history)| [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 2666 | 3158 |
-| 2 | [Mighty Tigers](https://fantasy.premierleague.com/entry/1926251/history)| [Jeremy Connell](https://fantasy.premierleague.com/entry/1926251/history) | 2617 | 12305 |
-| 3 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/history)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 2481 | 135640 |
-| 4 | [Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/history)| [Ben Shaw](https://fantasy.premierleague.com/entry/682992/history) | 2416 | 266871 |
-| 5 | [Lord of the Ings](https://fantasy.premierleague.com/entry/6653126/history)| [Ben Carter](https://fantasy.premierleague.com/entry/6653126/history) | 2371 | 392137 |
-| 6 | [Fidler utd](https://fantasy.premierleague.com/entry/2516368/history)| [Jack Fidler](https://fantasy.premierleague.com/entry/2516368/history) | 2366 | 408667 |
-| 7 | [Nintendo Dias](https://fantasy.premierleague.com/entry/115216/history)| [Oscar Murphy](https://fantasy.premierleague.com/entry/115216/history) | 2358 | 436440 |
-| 8 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/history)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 2337 | 510323 |
-| 9 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/history)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 2270 | 801788 |
-| 10 | [Finding Neto](https://fantasy.premierleague.com/entry/801361/history)| [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history) | 2256 | 872800 |
-| 11 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/history)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 2240 | 958729 |
-| 12 | [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/history)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 2216 | 1099605 |
-| 13 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/history)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 2214 | 1109749 |
-| 14 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/history)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 2193 | 1242616 |
-| 15 | [Swissa Toney](https://fantasy.premierleague.com/entry/25712/history)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 2191 | 1256618 |
-| 16 | [Half Baked](https://fantasy.premierleague.com/entry/4093745/history)| [Danny Baker](https://fantasy.premierleague.com/entry/4093745/history) | 2176 | 1355475 |
-| 17 | [fabiain](https://fantasy.premierleague.com/entry/208658/history)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 2100 | 1924261 |
-| 18 | [Chun Chums FC](https://fantasy.premierleague.com/entry/3917045/history)| [Chun Lee](https://fantasy.premierleague.com/entry/3917045/history) | 2072 | 2152131 |
-| 19 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/history)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 1960 | 3168433 |
-| 20 | [Tim’s Ream Team](https://fantasy.premierleague.com/entry/721136/history)| [Jacques White](https://fantasy.premierleague.com/entry/721136/history) | 1666 | 6116058 |
-| 21 | [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/history)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 1384 | 7065603 |
-| 22 | [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/history)| [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 1301 | 8268798 |
-| 23 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/history)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | N/A | N/A |
+| Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Nintendo Dias](https://fantasy.premierleague.com/entry/115216/event/1)| [Oscar Murphy](https://fantasy.premierleague.com/entry/115216/history) | 16 | None | Salah (0) | 0/11 | 0 | 26.9% |
+| 2 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | None | Salah (0) | 0/11 | 0 | 33.1% |
+| 3 | [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/event/1)| [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 16 | None | Salah (0) | 0/11 | 0 | 33.6% |
+| 4 | [Mighty Tigers](https://fantasy.premierleague.com/entry/1926251/event/1)| [Jeremy Connell](https://fantasy.premierleague.com/entry/1926251/history) | 16 | None | Salah (0) | 0/11 | 0 | 29.7% |
+| 5 | [Tim’s Ream Team](https://fantasy.premierleague.com/entry/721136/event/1)| [Jacques White](https://fantasy.premierleague.com/entry/721136/history) | 14 | None | Darwin (0) | 0/11 | 0 | 22.8% |
+| 6 | [Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/event/1)| [Ben Shaw](https://fantasy.premierleague.com/entry/682992/history) | 13 | None | Salah (0) | 0/11 | 0 | 28.3% |
+| 7 | [Lord of the Ings](https://fantasy.premierleague.com/entry/6653126/event/1)| [Ben Carter](https://fantasy.premierleague.com/entry/6653126/history) | 11 | None | Son (0) | 0/11 | 0 | 16.5% |
+| 8 | [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 11 | None | Salah (0) | 0/11 | 0 | 22.7% |
+| 9 | [Chun Chums FC](https://fantasy.premierleague.com/entry/3917045/event/1)| [Chun Lee](https://fantasy.premierleague.com/entry/3917045/history) | 11 | None | Salah (0) | 0/11 | 0 | 22.9% |
+| 10 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 10 | None | Salah (0) | 0/11 | 0 | 35.0% |
+| 11 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | None | Salah (0) | 0/11 | 0 | 31.6% |
+| 12 | [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1)| [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history) | 10 | None | Salah (0) | 0/11 | 0 | 35.3% |
+| 13 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 10 | None | Salah (0) | 0/11 | 0 | 23.8% |
+| 14 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 10 | None | Salah (0) | 0/11 | 0 | 30.1% |
+| 15 | [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1)| [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 9 | None | Antonio (0) | 0/11 | 0 | 16.3% |
+| 16 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | None | Jesus (2) | 0/11 | 0 | 16.8% |
+| 17 | [Fidler utd](https://fantasy.premierleague.com/entry/2516368/event/1)| [Jack Fidler](https://fantasy.premierleague.com/entry/2516368/history) | 9 | None | Son (0) | 0/11 | 0 | 21.2% |
+| 18 | [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 8 | None | Salah (0) | 0/11 | 0 | 19.8% |
+| 19 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 6 | None | Haaland (0) | 0/11 | 0 | 15.4% |
+| 20 | [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1)| [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history) | 2 | None | Toney (0) | 0/11 | 0 | 22.8% |
+| 21 | [Half Baked](https://fantasy.premierleague.com/entry/4093745/event/1)| [Danny Baker](https://fantasy.premierleague.com/entry/4093745/history) | 2 | None | Haaland (0) | 0/11 | 0 | 24.0% |
+| 22 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 0 | None | Vardy (0) | 0/11 | 0 | 8.9% |
+| 23 | [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 0 | None | Haaland (0) | 0/11 | 0 | 15.8% |
+| 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 0 | None | Haaland (0) | 0/11 | 0 | 22.0% |
 ## Graphs:
-[[https://github.com/mwinokan/FPL_GUI/blob/main/images/GuildfordUltimateLaLiga_rank_history.png|alt=graph_past_rank]]
-Accurate as of 2022-08-05 12:56:47, (GW0)
+[[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
+Accurate as of 2022-08-05 21:20:52, (GW1)
 

@@ -1,0 +1,40 @@
+### 🤓 GW1 Nerd (most template)
+[Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1) [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history)
+### 🎓 GW1 Innovator (Least Template Team)
+[Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history)
+## League Template:
+| Position | 1st | 2nd | 3rd |
+| --- | --- | --- | --- |
+| Captain | Salah (71.4%)| Jesus (9.5%)| Haaland (9.5%)|
+| Goalkeepers | Ward (71.4%)| Ramsdale (38.1%)| Mendy (14.3%)|
+| Defence | Alexander-Arnold (90.5%)| Cancelo (66.7%)| N.Williams (57.1%)|
+| Midfield | Salah (76.2%)| Andreas (76.2%)| Martinelli (47.6%)|
+| Forwards | Jesus (81.0%)| Haaland (71.4%)| Archer (33.3%)|
+## League Table:
+| Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [*Insert Name Here*](https://fantasy.premierleague.com/entry/1542579/event/1)| [Jordan Hookins](https://fantasy.premierleague.com/entry/1542579/history) | 16 | None | Salah (0) | 0/11 | 0 | 30.7% |
+| 2 | [Klipperty Klopperty](https://fantasy.premierleague.com/entry/6488445/event/1)| [Philip Surplice](https://fantasy.premierleague.com/entry/6488445/history) | 16 | None | Salah (0) | 0/11 | 0 | 31.1% |
+| 3 | [Atlénico Haman](https://fantasy.premierleague.com/entry/5416184/event/1)| [Nick Harman](https://fantasy.premierleague.com/entry/5416184/history) | 16 | None | Salah (0) | 0/11 | 0 | 30.2% |
+| 4 | [AFC Richmond](https://fantasy.premierleague.com/entry/50823/event/1)| [William Golightly](https://fantasy.premierleague.com/entry/50823/history) | 16 | None | Salah (0) | 0/11 | 0 | 31.9% |
+| 5 | [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1)| [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 16 | None | Salah (0) | 0/11 | 0 | 34.2% |
+| 6 | [On The Beach](https://fantasy.premierleague.com/entry/1066335/event/1)| [George Roberts](https://fantasy.premierleague.com/entry/1066335/history) | 16 | None | Salah (0) | 0/11 | 0 | 34.0% |
+| 7 | [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1)| [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 15 | None | Jesus (2) | 0/11 | 0 | 25.3% |
+| 8 | [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1)| [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history) | 14 | None | Salah (0) | 0/11 | 0 | 27.7% |
+| 9 | [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history) | 11 | None | Son (0) | 0/11 | 0 | 21.9% |
+| 10 | [Kengni score though?](https://fantasy.premierleague.com/entry/7441635/event/1)| [Ruth Cawdron](https://fantasy.premierleague.com/entry/7441635/history) | 10 | None | Salah (0) | 0/11 | 0 | 32.2% |
+| 11 | [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1)| [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history) | 10 | None | Salah (0) | 0/11 | 0 | 34.6% |
+| 12 | [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history) | 10 | None | Salah (0) | 0/11 | 0 | 24.1% |
+| 13 | [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1)| [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history) | 10 | None | Haaland (0) | 0/11 | 0 | 14.2% |
+| 14 | [Garnacho cheese](https://fantasy.premierleague.com/entry/2265993/event/1)| [Joseph Cortvriend](https://fantasy.premierleague.com/entry/2265993/history) | 10 | None | Salah (0) | 0/11 | 0 | 29.5% |
+| 15 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 10 | None | Salah (0) | 0/11 | 0 | 23.8% |
+| 16 | [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history) | 6 | None | Jesus (2) | 0/11 | 0 | 17.5% |
+| 17 | [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history) | 5 | None | Darwin (0) | 0/11 | 0 | 26.1% |
+| 18 | [It's coming Holmes](https://fantasy.premierleague.com/entry/3366325/event/1)| [John Simpson](https://fantasy.premierleague.com/entry/3366325/history) | 5 | None | Haaland (0) | 0/11 | 0 | 28.2% |
+| 19 | [Set & Forget FC](https://fantasy.premierleague.com/entry/3547609/event/1)| [Ben Black](https://fantasy.premierleague.com/entry/3547609/history) | 4 | None | Salah (0) | 0/11 | 0 | 20.1% |
+| 20 | [Darwinners](https://fantasy.premierleague.com/entry/7379384/event/1)| [Neave Ahmadi](https://fantasy.premierleague.com/entry/7379384/history) | 2 | None | Salah (0) | 0/11 | 0 | 26.6% |
+| 21 | [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1)| [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history) | 0 | None | Salah (0) | 0/11 | 0 | 29.1% |
+## Graphs:
+[[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
+Accurate as of 2022-08-05 21:20:52, (GW1)
+
