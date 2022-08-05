@@ -7,12 +7,24 @@
 ### 🎩 GW1 Gentleman (Best captain)
 [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) [(Matthew Wiggins)](https://fantasy.premierleague.com/entry/2778113/history)
 
-[Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
+### 🍋 GW1 Lemon (Worst captain)
+[Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
+
+[Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) [(Joe Pashley)](https://fantasy.premierleague.com/entry/1737071/history)
+
+[360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1) [(Horatio Turner)](https://fantasy.premierleague.com/entry/123660/history)
+
+[Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1) [(Max Winokan)](https://fantasy.premierleague.com/entry/780664/history)
+
+[Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1) [(Thomas Allan)](https://fantasy.premierleague.com/entry/1153277/history)
+
+[Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
+
+[Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1) [(Ethan Barker)](https://fantasy.premierleague.com/entry/1105564/history)
 
 [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 
-### 🍋 GW1 Lemon (Worst captain)
-[Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
+[Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
 
 ### 🤓 GW1 Nerd (most template)
 [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
@@ -41,5 +53,5 @@
 | 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 2 | 5832908 | Salah (0) | 1/12 | 2.0 | 21.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 22:40:50, (GW1)
+Accurate as of 2022-08-05 22:48:15, (GW1)
 

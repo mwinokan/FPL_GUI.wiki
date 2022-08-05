@@ -9,10 +9,104 @@
 ### 🎩 GW1 Gentleman (Best captain)
 [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/event/1) [(Harry Everett)](https://fantasy.premierleague.com/entry/2795914/history)
 
+[Sam](https://fantasy.premierleague.com/entry/6441720/event/1) [(Sam Collins)](https://fantasy.premierleague.com/entry/6441720/history)
+
+[Quiequam & Carry On](https://fantasy.premierleague.com/entry/4542423/event/1) [(Reece Smith)](https://fantasy.premierleague.com/entry/4542423/history)
+
+[The bestdiñho](https://fantasy.premierleague.com/entry/5150659/event/1) [(Colm Ryan)](https://fantasy.premierleague.com/entry/5150659/history)
+
+[Nowy Kleparz FC](https://fantasy.premierleague.com/entry/5292120/event/1) [(Adam Jekiel)](https://fantasy.premierleague.com/entry/5292120/history)
+
+[Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1) [(James Ball)](https://fantasy.premierleague.com/entry/4051988/history)
+
 ### 🍋 GW1 Lemon (Worst captain)
 [Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1) [(Holly Bradburn)](https://fantasy.premierleague.com/entry/4940906/history)
 
 [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) [(Chris Palmer)](https://fantasy.premierleague.com/entry/4911229/history)
+
+[Juicy Bois](https://fantasy.premierleague.com/entry/4237714/event/1) [(Andrew Troon)](https://fantasy.premierleague.com/entry/4237714/history)
+
+[A.Ramsdale Winton FC](https://fantasy.premierleague.com/entry/6189476/event/1) [(Matt Pollard)](https://fantasy.premierleague.com/entry/6189476/history)
+
+[Kick Dias](https://fantasy.premierleague.com/entry/5836209/event/1) [(Jade Bacon)](https://fantasy.premierleague.com/entry/5836209/history)
+
+[BevoFC](https://fantasy.premierleague.com/entry/2866463/event/1) [(ben evans)](https://fantasy.premierleague.com/entry/2866463/history)
+
+[The Gyaldem Did](https://fantasy.premierleague.com/entry/7801620/event/1) [(Harry Wilkinson)](https://fantasy.premierleague.com/entry/7801620/history)
+
+[Ur mum? 11/10, peng!](https://fantasy.premierleague.com/entry/1391450/event/1) [(Ryan Mugnier)](https://fantasy.premierleague.com/entry/1391450/history)
+
+[Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) [(Joe Pashley)](https://fantasy.premierleague.com/entry/1737071/history)
+
+[Cheese fc](https://fantasy.premierleague.com/entry/748795/event/1) [(Edward Capper)](https://fantasy.premierleague.com/entry/748795/history)
+
+[Chicken Tackle](https://fantasy.premierleague.com/entry/7071106/event/1) [(Hannah Beaumont)](https://fantasy.premierleague.com/entry/7071106/history)
+
+[Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1) [(Harry Buttery)](https://fantasy.premierleague.com/entry/5764913/history)
+
+[swaggy’s bois](https://fantasy.premierleague.com/entry/7545553/event/1) [(Priam Ghatak)](https://fantasy.premierleague.com/entry/7545553/history)
+
+[Lingardium Leviosa](https://fantasy.premierleague.com/entry/771614/event/1) [(Daniel Cornwall)](https://fantasy.premierleague.com/entry/771614/history)
+
+[Lingardium Leviosa](https://fantasy.premierleague.com/entry/1842396/event/1) [(James Leaper)](https://fantasy.premierleague.com/entry/1842396/history)
+
+[Hell’s Angels](https://fantasy.premierleague.com/entry/2186211/event/1) [(Helen Bamford)](https://fantasy.premierleague.com/entry/2186211/history)
+
+[Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) [(Lauren Sloan)](https://fantasy.premierleague.com/entry/4887593/history)
+
+[Malt Shovel](https://fantasy.premierleague.com/entry/4620326/event/1) [(Jamie Gibbons)](https://fantasy.premierleague.com/entry/4620326/history)
+
+[360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1) [(Horatio Turner)](https://fantasy.premierleague.com/entry/123660/history)
+
+[whoop your kane diaz](https://fantasy.premierleague.com/entry/2312649/event/1) [(Matthew Phillips)](https://fantasy.premierleague.com/entry/2312649/history)
+
+[Pegs11](https://fantasy.premierleague.com/entry/7682086/event/1) [(Liam Pegler)](https://fantasy.premierleague.com/entry/7682086/history)
+
+[Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/event/1) [(Patrick Fitzgerald)](https://fantasy.premierleague.com/entry/1242439/history)
+
+[Partey Time](https://fantasy.premierleague.com/entry/2083471/event/1) [(Joel Currie)](https://fantasy.premierleague.com/entry/2083471/history)
+
+[fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
+
+[Firminos Dentist](https://fantasy.premierleague.com/entry/1886758/event/1) [(Adam French)](https://fantasy.premierleague.com/entry/1886758/history)
+
+[The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1) [(Jonah Varney)](https://fantasy.premierleague.com/entry/587733/history)
+
+[Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1) [(Max Winokan)](https://fantasy.premierleague.com/entry/780664/history)
+
+[Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1) [(Thomas Allan)](https://fantasy.premierleague.com/entry/1153277/history)
+
+[Another easy W](https://fantasy.premierleague.com/entry/1629225/event/1) [(Kieran Sabine)](https://fantasy.premierleague.com/entry/1629225/history)
+
+[Your Mum](https://fantasy.premierleague.com/entry/1050000/event/1) [(James White)](https://fantasy.premierleague.com/entry/1050000/history)
+
+[Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1) [(Harry Moschetti)](https://fantasy.premierleague.com/entry/1402223/history)
+
+[dan](https://fantasy.premierleague.com/entry/3423278/event/1) [(Daniel Jarred)](https://fantasy.premierleague.com/entry/3423278/history)
+
+[I love fantasy fc](https://fantasy.premierleague.com/entry/5870020/event/1) [(Millie Groom)](https://fantasy.premierleague.com/entry/5870020/history)
+
+[Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
+
+[Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1) [(Ethan Barker)](https://fantasy.premierleague.com/entry/1105564/history)
+
+[Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1) [(Hannah Wagman)](https://fantasy.premierleague.com/entry/5243963/history)
+
+[Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1) [(Aldo Ventresca)](https://fantasy.premierleague.com/entry/5250876/history)
+
+[SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1) [(Cédric Vallée)](https://fantasy.premierleague.com/entry/7672908/history)
+
+[Baedegaard](https://fantasy.premierleague.com/entry/105722/event/1) [(Owen Wilmot)](https://fantasy.premierleague.com/entry/105722/history)
+
+[ABCDE FC](https://fantasy.premierleague.com/entry/71985/event/1) [(Ben Pelling)](https://fantasy.premierleague.com/entry/71985/history)
+
+[Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
+
+[Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/event/1) [(Ben Shaw)](https://fantasy.premierleague.com/entry/682992/history)
+
+[Fred again…](https://fantasy.premierleague.com/entry/312416/event/1) [(Josh Wilkin)](https://fantasy.premierleague.com/entry/312416/history)
+
+[Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1) [(Jacob Slater)](https://fantasy.premierleague.com/entry/6479093/history)
 
 ### 🤓 GW1 Nerd (most template)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
@@ -81,5 +175,5 @@
 | 50 | [Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1)| [Holly Bradburn](https://fantasy.premierleague.com/entry/4940906/history) | 3 | 5660502 | Son (0) | 2/12 | 1.5 | 16.3% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 22:40:50, (GW1)
+Accurate as of 2022-08-05 22:48:15, (GW1)
 
