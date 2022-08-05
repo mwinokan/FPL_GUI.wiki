@@ -1,7 +1,5 @@
-Generated at: 2022-08-05 11:38:00, (GW0)
-
 ## League Table:
-| Position (GW-1) | Team Name | Manager | Total Score | GW0 Score | Current Rank | GW0 Rank |
+| Position (Last GW) | Team Name | Manager | Total Score | GW0 Score | Current Rank | GW0 Rank |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/history)| [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 0 | 0 | None | None |
 | 2 | [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/history)| [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 0 | 0 | None | None |
@@ -15,3 +13,5 @@ Generated at: 2022-08-05 11:38:00, (GW0)
 | 10 | [Benanarahma](https://fantasy.premierleague.com/entry/1105564/history)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 0 | 0 | None | None |
 ### Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/TheRBSDiamondInvitational_rank_history.png|alt=graph_past_rank]]
+Accurate as of 2022-08-05 11:40:22, (GW0)
+

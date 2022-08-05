@@ -1,7 +1,5 @@
-Generated at: 2022-08-05 11:38:00, (GW0)
-
 ## League Table:
-| Position (GW-1) | Team Name | Manager | Total Score | GW0 Score | Current Rank | GW0 Rank |
+| Position (Last GW) | Team Name | Manager | Total Score | GW0 Score | Current Rank | GW0 Rank |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/history)| [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 0 | 0 | None | None |
 | 2 | [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/history)| [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 0 | 0 | None | None |
@@ -55,3 +53,5 @@ Generated at: 2022-08-05 11:38:00, (GW0)
 | 50 | [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/history)| [Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history) | 0 | 0 | None | None |
 ### Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/TescoBeanValueToiletLeague_rank_history.png|alt=graph_past_rank]]
+Accurate as of 2022-08-05 11:40:22, (GW0)
+
