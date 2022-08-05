@@ -1,6 +1,9 @@
 ### 👑 GW1 King (Best GW Score)
 [*Insert Name Here*](https://fantasy.premierleague.com/entry/1542579/event/1) [Jordan Hookins](https://fantasy.premierleague.com/entry/1542579/history)
+
 ### 🐓 GW1 Cock (Worst GW Score)
+[I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1) [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history)
+
 ### 🤓 GW1 Nerd (most template)
 [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1) [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -39,5 +42,5 @@
 | 21 | [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1)| [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history) | 0 | None | Salah (0) | 0/12.0 | 0 | 29.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:51:25, (GW1)
+Accurate as of 2022-08-05 22:02:19, (GW1)
 

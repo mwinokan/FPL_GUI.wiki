@@ -1,9 +1,21 @@
 ### 👑 GW1 King (Best GW Score)
 [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/event/1) [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history)
+
 [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1) [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history)
+
 [Sam](https://fantasy.premierleague.com/entry/6441720/event/1) [Sam Collins](https://fantasy.premierleague.com/entry/6441720/history)
+
 [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1) [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history)
+
 ### 🐓 GW1 Cock (Worst GW Score)
+[Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history)
+
+[Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1) [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history)
+
+[Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history)
+
+[Rubber Digne Rapids](https://fantasy.premierleague.com/entry/2334854/event/1) [Adam Fenton](https://fantasy.premierleague.com/entry/2334854/history)
+
 ### 🤓 GW1 Nerd (most template)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [Iain L](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -70,5 +82,5 @@
 | 49 | [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history) | 0 | None | Havertz (0) | 0/12.0 | 0 | 8.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:51:25, (GW1)
+Accurate as of 2022-08-05 22:02:19, (GW1)
 

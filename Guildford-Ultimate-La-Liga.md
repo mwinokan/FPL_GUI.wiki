@@ -1,8 +1,17 @@
 ### 👑 GW1 King (Best GW Score)
 [Tim’s Ream Team](https://fantasy.premierleague.com/entry/721136/event/1) [Jacques White](https://fantasy.premierleague.com/entry/721136/history)
+
 [Nintendo Dias](https://fantasy.premierleague.com/entry/115216/event/1) [Oscar Murphy](https://fantasy.premierleague.com/entry/115216/history)
+
 [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)
+
 ### 🐓 GW1 Cock (Worst GW Score)
+[Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1) [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history)
+
+[Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) [james cushen](https://fantasy.premierleague.com/entry/1193508/history)
+
+[Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history)
+
 ### 🤓 GW1 Nerd (most template)
 [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -44,5 +53,5 @@
 | 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 0 | None | Haaland (0) | 0/12.0 | 0 | 22.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:51:25, (GW1)
+Accurate as of 2022-08-05 22:02:19, (GW1)
 

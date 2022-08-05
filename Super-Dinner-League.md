@@ -1,6 +1,9 @@
 ### 👑 GW1 King (Best GW Score)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [Iain L](https://fantasy.premierleague.com/entry/208658/history)
+
 ### 🐓 GW1 Cock (Worst GW Score)
+[Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history)
+
 ### 🤓 GW1 Nerd (most template)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [Iain L](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -24,5 +27,5 @@
 | 6 | [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 0 | None | Kane (0) | 0/12.0 | 0 | 11.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-05 21:51:25, (GW1)
+Accurate as of 2022-08-05 22:02:19, (GW1)
 
