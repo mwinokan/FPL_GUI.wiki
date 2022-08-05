@@ -1,9 +1,19 @@
 # Tesco Bean Value Toilet League
-Generated at: 2022-08-05 11:10:16
+Generated at: 2022-08-05 11:11:21
 
 GW: 0
 ## GW Awards:
-### Best GW### Worst GW### Best Transfers### Worst Transfers### Best Captain### Worst Captain### Most benched team### Most carded team### Most template team### Most differential team## League Template:
+### Best GW
+### Worst GW
+### Best Transfers
+### Worst Transfers
+### Best Captain
+### Worst Captain
+### Most benched team
+### Most carded team
+### Most template team
+### Most differential team
+## League Template:
 ## League Table:
 | Position | Team Name | Manager | Total Score | GW0 Score | Current Rank | GW0 Rank |
 | --- | --- | --- | --- | --- | --- | --- |
