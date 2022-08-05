@@ -1,7 +1,5 @@
-# Tesco Bean Value Toilet League
-Generated at: 2022-08-05 11:36:56
+Generated at: 2022-08-05 11:38:00, (GW0)
 
-GW: 0
 ## League Table:
 | Position (GW-1) | Team Name | Manager | Total Score | GW0 Score | Current Rank | GW0 Rank |
 | --- | --- | --- | --- | --- | --- | --- |
