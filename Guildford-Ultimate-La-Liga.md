@@ -11,10 +11,10 @@
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
-| pos_str | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (54.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (16.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (8.3%)|
-| Goalkeepers | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Ward (41.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Ramsdale (29.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Ederson (16.7%)|
+| Captain | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (54.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (16.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (8.3%)|
+| Keepers | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Ramsdale (25.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Ederson (16.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Ward (12.5%)|
 | Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Alexander-Arnold (75.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Cancelo (50.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] James (45.8%)|
-| Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Andreas (54.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (37.5%)|
+| Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (37.5%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (33.3%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (25.0%)|
 ## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -45,5 +45,5 @@
 | 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 1 | 7152730 | Haaland (0) | 1/12 | 1.0 | 22.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:34:20, (GW1)
+Accurate as of 2022-08-06 12:37:08, (GW1)
 
