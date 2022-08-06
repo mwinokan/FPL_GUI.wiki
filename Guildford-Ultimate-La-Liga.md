@@ -22,7 +22,7 @@
 | 1 | [Tim’s Ream Team](https://fantasy.premierleague.com/entry/721136/event/1)| [Jacques White](https://fantasy.premierleague.com/entry/721136/history) | 21 | 291249 | Darwin (0) | 4/12 | 5.2 | 22.7% |
 | 2 | [Mighty Tigers](https://fantasy.premierleague.com/entry/1926251/event/1)| [Jeremy Connell](https://fantasy.premierleague.com/entry/1926251/history) | 20 | 857312 | Salah (2) | 7/12 | 2.9 | 29.6% |
 | 3 | [Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/event/1)| [Ben Shaw](https://fantasy.premierleague.com/entry/682992/history) | 20 | 857312 | Salah (2) | 7/12 | 2.9 | 28.2% |
-| 4 | [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/event/1)| [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 20 | 857312 | Salah (2) | 7/12 | 2.9 | 33.5% |
+| 4 | [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/event/1)| [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 20 | 857312 | Salah (2) | 7/12 | 2.9 | 33.4% |
 | 5 | [Nintendo Dias](https://fantasy.premierleague.com/entry/115216/event/1)| [Oscar Murphy](https://fantasy.premierleague.com/entry/115216/history) | 20 | 857312 | Salah (2) | 7/12 | 2.9 | 26.8% |
 | 6 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 19 | 857312 | Salah (2) | 6/12 | 3.2 | 32.9% |
 | 7 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 17 | 2001733 | Salah (2) | 7/12 | 2.4 | 23.6% |
@@ -32,18 +32,18 @@
 | 11 | [Fidler utd](https://fantasy.premierleague.com/entry/2516368/event/1)| [Jack Fidler](https://fantasy.premierleague.com/entry/2516368/history) | 14 | 2214546 | Son (0) | 4/12 | 3.5 | 21.2% |
 | 12 | [Chun Chums FC](https://fantasy.premierleague.com/entry/3917045/event/1)| [Chun Lee](https://fantasy.premierleague.com/entry/3917045/history) | 14 | 2432086 | Salah (2) | 6/12 | 2.3 | 22.8% |
 | 13 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 14 | 2631719 | Salah (2) | 6/12 | 2.3 | 30.0% |
-| 14 | [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1)| [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history) | 14 | 2631719 | Salah (2) | 6/12 | 2.3 | 35.2% |
+| 14 | [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1)| [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history) | 14 | 2631719 | Salah (2) | 6/12 | 2.3 | 35.1% |
 | 15 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 14 | 2631719 | Salah (2) | 6/12 | 2.3 | 34.9% |
 | 16 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 13 | 2631719 | Salah (2) | 5/12 | 2.6 | 31.4% |
-| 17 | [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 12 | 3476106 | Salah (2) | 5/16 | 2.4 | 19.7% |
+| 17 | [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 12 **BB**| 3476106 | Salah (2) | 5/16 | 2.4 | 19.6% |
 | 18 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 11 | 3476106 | Jesus (4) | 5/12 | 2.2 | 16.7% |
 | 19 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 8 | 4459526 | Haaland (0) | 2/12 | 4.0 | 15.4% |
 | 20 | [Half Baked](https://fantasy.premierleague.com/entry/4093745/event/1)| [Danny Baker](https://fantasy.premierleague.com/entry/4093745/history) | 4 | 5832886 | Haaland (0) | 3/12 | 1.3 | 23.9% |
-| 21 | [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1)| [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history) | 4 | 5832886 | Toney (0) | 3/12 | 1.3 | 22.7% |
+| 21 | [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1)| [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history) | 4 | 5832886 | Toney (0) | 3/12 | 1.3 | 22.6% |
 | 22 | [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 3 | 7152730 | Haaland (0) | 3/12 | 1.0 | 15.8% |
 | 23 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 2 | 7152730 | Vardy (0) | 2/12 | 1.0 | 8.9% |
 | 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 1 | 7152730 | Haaland (0) | 1/12 | 1.0 | 22.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:37:08, (GW1)
+Accurate as of 2022-08-06 12:45:56, (GW1)
 
