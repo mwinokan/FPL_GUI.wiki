@@ -24,8 +24,8 @@
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/event/1)| [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 21 | 266270 | Jesus (4) | 6/16 | 3.5 | 25.3% |
-| 2 | [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1)| [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history) | 21 | 266270 | Salah (0) | 3/12 | 7.0 | 17.8% |
-| 3 | [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1)| [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history) | 20 | 291249 | Salah (0) | 3/12 | 6.7 | 30.8% |
+| 2 | [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1)| [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history) | 21 | 266270 | Salah (0) | 3/12 | 7.0 | 17.7% |
+| 3 | [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1)| [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history) | 20 | 291249 | Salah (0) | 3/12 | 6.7 | 30.7% |
 | 4 | [Sam](https://fantasy.premierleague.com/entry/6441720/event/1)| [Sam Collins](https://fantasy.premierleague.com/entry/6441720/history) | 18 | 553969 | Jesus (4) | 4/12 | 4.5 | 30.7% |
 | 5 | [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1)| [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history) | 17 | 668360 | De Bruyne (0) | 3/12 | 5.7 | 15.6% |
 | 6 | [Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1)| [Aldo Ventresca](https://fantasy.premierleague.com/entry/5250876/history) | 17 | 668360 | Salah (0) | 2/16 | 8.5 | 18.4% |
@@ -34,7 +34,7 @@
 | 9 | [ABCDE FC](https://fantasy.premierleague.com/entry/71985/event/1)| [Ben Pelling](https://fantasy.premierleague.com/entry/71985/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 30.6% |
 | 10 | [Baedegaard](https://fantasy.premierleague.com/entry/105722/event/1)| [Owen Wilmot](https://fantasy.premierleague.com/entry/105722/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 31.5% |
 | 11 | [Quiequam & Carry On](https://fantasy.premierleague.com/entry/4542423/event/1)| [Reece Smith](https://fantasy.premierleague.com/entry/4542423/history) | 16 | 857312 | Jesus (4) | 3/12 | 5.3 | 17.6% |
-| 12 | [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1)| [Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history) | 14 | 1541754 | Salah (0) | 3/12 | 4.7 | 25.1% |
+| 12 | [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1)| [Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history) | 14 | 1541754 | Salah (0) | 3/12 | 4.7 | 25.0% |
 | 13 | [dan](https://fantasy.premierleague.com/entry/3423278/event/1)| [Daniel Jarred](https://fantasy.premierleague.com/entry/3423278/history) | 14 | 1541754 | Luis Díaz (0) | 2/12 | 7.0 | 15.6% |
 | 14 | [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 28.4% |
 | 15 | [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 13 | 2001733 | Son (0) | 3/12 | 4.3 | 28.9% |
@@ -53,7 +53,7 @@
 | 28 | [Partey Time](https://fantasy.premierleague.com/entry/2083471/event/1)| [Joel Currie](https://fantasy.premierleague.com/entry/2083471/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 32.4% |
 | 29 | [Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/event/1)| [Patrick Fitzgerald](https://fantasy.premierleague.com/entry/1242439/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.2% |
 | 30 | [Pegs11](https://fantasy.premierleague.com/entry/7682086/event/1)| [Liam Pegler](https://fantasy.premierleague.com/entry/7682086/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 22.0% |
-| 31 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | 3476106 | Jesus (4) | 3/12 | 3.0 | 16.8% |
+| 31 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | 3476106 | Jesus (4) | 3/12 | 3.0 | 16.7% |
 | 32 | [Malt Shovel](https://fantasy.premierleague.com/entry/4620326/event/1)| [Jamie Gibbons](https://fantasy.premierleague.com/entry/4620326/history) | 9 | 3476106 | Son (0) | 2/12 | 4.5 | 22.7% |
 | 33 | [Hell’s Angels](https://fantasy.premierleague.com/entry/2186211/event/1)| [Helen Bamford](https://fantasy.premierleague.com/entry/2186211/history) | 9 | 3476106 | Salah (0) | 2/12 | 4.5 | 21.1% |
 | 34 | [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 8 | 3686055 | Salah (0) | 2/12 | 4.0 | 31.8% |
@@ -71,9 +71,9 @@
 | 46 | [Kick Dias](https://fantasy.premierleague.com/entry/5836209/event/1)| [Jade Bacon](https://fantasy.premierleague.com/entry/5836209/history) | 4 | 5353951 | De Bruyne (0) | 2/12 | 2.0 | 15.5% |
 | 47 | [A.Ramsdale Winton FC](https://fantasy.premierleague.com/entry/6189476/event/1)| [Matt Pollard](https://fantasy.premierleague.com/entry/6189476/history) | 4 | 5353951 | Kane (0) | 2/13 | 2.0 | 29.1% |
 | 48 | [Juicy Bois](https://fantasy.premierleague.com/entry/4237714/event/1)| [Andrew Troon](https://fantasy.premierleague.com/entry/4237714/history) | 4 | 5353951 | Darwin (0) | 2/12 | 2.0 | 25.6% |
-| 49 | [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1)| [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 3 | 5660482 | Kane (0) | 1/12 | 3.0 | 14.9% |
+| 49 | [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1)| [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 3 | 5660482 | Kane (0) | 1/12 | 3.0 | 14.8% |
 | 50 | [Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1)| [Holly Bradburn](https://fantasy.premierleague.com/entry/4940906/history) | 3 | 5660482 | Son (0) | 2/12 | 1.5 | 16.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 11:18:15, (GW1)
+Accurate as of 2022-08-06 11:55:40, (GW1)
 

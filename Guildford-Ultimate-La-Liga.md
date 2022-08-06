@@ -39,7 +39,7 @@
 | 14 | [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1)| [Jon Heasman](https://fantasy.premierleague.com/entry/801361/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 35.2% |
 | 15 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.4% |
 | 16 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 34.9% |
-| 17 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | 3476106 | Jesus (4) | 3/12 | 3.0 | 16.8% |
+| 17 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | 3476106 | Jesus (4) | 3/12 | 3.0 | 16.7% |
 | 18 | [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 9 | 3476106 | Salah (0) | 2/16 | 4.5 | 19.7% |
 | 19 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 7 | 4459526 | Haaland (0) | 1/12 | 7.0 | 15.4% |
 | 20 | [Half Baked](https://fantasy.premierleague.com/entry/4093745/event/1)| [Danny Baker](https://fantasy.premierleague.com/entry/4093745/history) | 2 | 5832886 | Haaland (0) | 1/12 | 2.0 | 23.9% |
@@ -49,5 +49,5 @@
 | 24 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 0 | 7152730 | Vardy (0) | 0/12 | 0 | 8.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 11:18:15, (GW1)
+Accurate as of 2022-08-06 11:55:40, (GW1)
 
