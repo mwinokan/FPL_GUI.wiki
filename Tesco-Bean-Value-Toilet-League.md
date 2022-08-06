@@ -75,5 +75,5 @@
 | 50 | [Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1)| [Holly Bradburn](https://fantasy.premierleague.com/entry/4940906/history) | 3 | 5660482 | Son (0) | 2/12 | 1.5 | 16.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 11:14:04, (GW1)
+Accurate as of 2022-08-06 11:18:15, (GW1)
 
