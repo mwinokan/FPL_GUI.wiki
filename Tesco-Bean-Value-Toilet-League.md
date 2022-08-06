@@ -93,5 +93,5 @@
 | 62 | [Rubber Digne Rapids](https://fantasy.premierleague.com/entry/2334854/event/1)| [Adam Fenton](https://fantasy.premierleague.com/entry/2334854/history) | 0 | 7152730 | Salah (0) | 0/12 | 0 | 16.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:23:55, (GW1)
+Accurate as of 2022-08-06 12:26:57, (GW1)
 
