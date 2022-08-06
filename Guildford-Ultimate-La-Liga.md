@@ -47,5 +47,5 @@
 | 24 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 2 | 7152730 | Vardy (0) | 2/12 | 1.0 | 8.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 13:44:54, (GW1)
+Accurate as of 2022-08-06 13:47:20, (GW1)
 

@@ -31,5 +31,5 @@
 | 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 5 | 5832886 | Salah (2) | 4/12 | 1.2 | 21.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 13:44:54, (GW1)
+Accurate as of 2022-08-06 13:47:20, (GW1)
 

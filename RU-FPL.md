@@ -50,5 +50,5 @@
 | 21 | [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1)| [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history) | 3 | 7152730 | Salah (2) | 3/12 | 1.0 | 28.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 13:44:54, (GW1)
+Accurate as of 2022-08-06 13:47:20, (GW1)
 
