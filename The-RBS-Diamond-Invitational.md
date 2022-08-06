@@ -17,7 +17,7 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (90.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (50.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Aston Villa.png]] Bailey (40.0%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (100.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (40.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin (30.0%)|
 ## League Table:
-| Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
+| # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history) | 26 | 56997 | Salah (2) | 7/12 | 3.7 | 31.4% |
 | 2 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 19 | 857312 | Salah (2) | 6/12 | 3.2 | 32.9% |
@@ -31,5 +31,5 @@
 | 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 4 | 5832886 | Salah (2) | 3/12 | 1.3 | 21.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:45:56, (GW1)
+Accurate as of 2022-08-06 12:49:45, (GW1)
 

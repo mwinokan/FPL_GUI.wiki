@@ -17,7 +17,7 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (37.5%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (33.3%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (25.0%)|
 ## League Table:
-| Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
+| # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Tim’s Ream Team](https://fantasy.premierleague.com/entry/721136/event/1)| [Jacques White](https://fantasy.premierleague.com/entry/721136/history) | 21 | 291249 | Darwin (0) | 4/12 | 5.2 | 22.7% |
 | 2 | [Mighty Tigers](https://fantasy.premierleague.com/entry/1926251/event/1)| [Jeremy Connell](https://fantasy.premierleague.com/entry/1926251/history) | 20 | 857312 | Salah (2) | 7/12 | 2.9 | 29.6% |
@@ -45,5 +45,5 @@
 | 24 | [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1)| [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 1 | 7152730 | Haaland (0) | 1/12 | 1.0 | 22.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:45:56, (GW1)
+Accurate as of 2022-08-06 12:49:45, (GW1)
 

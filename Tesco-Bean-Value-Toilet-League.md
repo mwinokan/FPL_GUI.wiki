@@ -19,7 +19,7 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (64.5%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (33.9%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Luis Díaz (24.2%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (37.1%)|
 ## League Table:
-| Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
+| # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Charles Darwin Nunez](https://fantasy.premierleague.com/entry/2795914/event/1)| [Harry Everett](https://fantasy.premierleague.com/entry/2795914/history) | 24 **BB**| 266270 | Jesus (4) | 9/16 | 2.7 | 25.3% |
 | 2 | [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1)| [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history) | 24 | 291249 | Salah (2) | 7/12 | 3.4 | 30.7% |
@@ -85,5 +85,5 @@
 | 62 | [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history) | 0 | 7152730 | Havertz (0) | 0/12 | 0 | 8.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:45:56, (GW1)
+Accurate as of 2022-08-06 12:49:45, (GW1)
 
