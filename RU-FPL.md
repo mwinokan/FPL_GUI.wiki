@@ -19,6 +19,7 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (77.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (50.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Aston Villa.png]] Bailey (31.8%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (81.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (68.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (22.7%)|
 ## League Table:
+Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JackHodgkins.png]] [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1)| [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 59 | 584717 | Salah (24) | 10/12 | 5.9 | 33.9% |
@@ -45,5 +46,5 @@
 | 22 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history) | 24 | 6703274 | Jesus (6) **TC**| 9/13 | 2.7 | 17.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:14:04, (GW1)
+Accurate as of 2022-08-07 00:16:29, (GW1)
 

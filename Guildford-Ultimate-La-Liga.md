@@ -17,6 +17,7 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (37.5%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (33.3%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (25.0%)|
 ## League Table:
+Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdShardlow.png]] [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 62 **BB**| 352573 | Salah (24) | 12/16 | 5.2 | 19.6% |
@@ -45,5 +46,5 @@
 | 24 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 11 | 7699563 | Haaland (0) | 3/12 | 3.7 | 15.3% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:14:04, (GW1)
+Accurate as of 2022-08-07 00:16:29, (GW1)
 

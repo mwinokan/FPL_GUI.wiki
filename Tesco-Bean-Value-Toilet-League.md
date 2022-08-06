@@ -17,6 +17,7 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (65.1%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (34.9%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Luis Díaz (25.4%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (76.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (46.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (36.5%)|
 ## League Table:
+Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AldoVentresca.png]] [Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1)| [Aldo Ventresca](https://fantasy.premierleague.com/entry/5250876/history) | 70 **BB**| 73219 | Salah (24) | 13/16 | 5.4 | 18.4% |
@@ -84,5 +85,5 @@
 | 63 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenjaminWilliams.png]] [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/event/1)| [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 10 | 7724942 | Haaland (0) | 5/12 | 2.0 | 18.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:14:04, (GW1)
+Accurate as of 2022-08-07 00:16:29, (GW1)
 
