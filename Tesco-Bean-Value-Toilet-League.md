@@ -4,22 +4,28 @@
 [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1) [(Jacob Slater)](https://fantasy.premierleague.com/entry/6479093/history)
 
 ### 🐓 GW1 Cock (Worst GW Score)
-[Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1) [(Holly Bradburn)](https://fantasy.premierleague.com/entry/4940906/history)
+[Rubber Digne Rapids](https://fantasy.premierleague.com/entry/2334854/event/1) [(Adam Fenton)](https://fantasy.premierleague.com/entry/2334854/history)
 
-[Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) [(Chris Palmer)](https://fantasy.premierleague.com/entry/4911229/history)
+[Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
+
+[Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1) [(Taylor Cousins)](https://fantasy.premierleague.com/entry/613936/history)
+
+[Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) [(Jacob Clipsham)](https://fantasy.premierleague.com/entry/3677532/history)
+
+[Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) [(james cushen)](https://fantasy.premierleague.com/entry/1193508/history)
 
 ### 🤓 GW1 Nerd (most template)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 GW1 Innovator (Least Template Team)
-[The Gyaldem Did](https://fantasy.premierleague.com/entry/7801620/event/1) [(Harry Wilkinson)](https://fantasy.premierleague.com/entry/7801620/history)
+[Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) [(Jacob Clipsham)](https://fantasy.premierleague.com/entry/3677532/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
-| Captain | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (56.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (12.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (10.0%)|
-| Goalkeepers | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Ward (48.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brighton.png]] Sánchez (20.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Ramsdale (16.0%)|
-| Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Alexander-Arnold (72.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Cancelo (60.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Nott'm Forest.png]] N.Williams (50.0%)|
-| Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (68.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Andreas (48.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (44.0%)|
-| Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (80.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (44.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (44.0%)|
+| Captain | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (51.6%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (9.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (9.7%)|
+| Goalkeepers | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Ward (41.9%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Mendy (19.4%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brighton.png]] Sánchez (16.1%)|
+| Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Alexander-Arnold (72.6%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Cancelo (54.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Nott'm Forest.png]] N.Williams (43.5%)|
+| Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (64.5%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Andreas (41.9%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (35.5%)|
+| Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (37.1%)|
 ## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -73,7 +79,19 @@
 | 48 | [Juicy Bois](https://fantasy.premierleague.com/entry/4237714/event/1)| [Andrew Troon](https://fantasy.premierleague.com/entry/4237714/history) | 4 | 5353951 | Darwin (0) | 2/12 | 2.0 | 25.6% |
 | 49 | [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1)| [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 3 | 5660482 | Kane (0) | 1/12 | 3.0 | 14.8% |
 | 50 | [Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1)| [Holly Bradburn](https://fantasy.premierleague.com/entry/4940906/history) | 3 | 5660482 | Son (0) | 2/12 | 1.5 | 16.2% |
+| 51 | [Detective Diaz](https://fantasy.premierleague.com/entry/109383/event/1)| [Alex Bamford](https://fantasy.premierleague.com/entry/109383/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 27.1% |
+| 52 | [I gave ur mum Matip](https://fantasy.premierleague.com/entry/4951064/event/1)| [Liam Spurgeon](https://fantasy.premierleague.com/entry/4951064/history) | 2 | 5832886 | Matip (0) | 1/12 | 2.0 | 18.7% |
+| 53 | [Haalandaise sauce](https://fantasy.premierleague.com/entry/4995331/event/1)| [Tom Drayton](https://fantasy.premierleague.com/entry/4995331/history) | 2 | 5832886 | Haaland (0) | 1/12 | 2.0 | 27.3% |
+| 54 | [Alisson Wonderland](https://fantasy.premierleague.com/entry/4999117/event/1)| [Will Harrington-Clark](https://fantasy.premierleague.com/entry/4999117/history) | 2 | 5832886 | Vardy (0) | 1/12 | 2.0 | 20.7% |
+| 55 | [French’s Fruitshoots](https://fantasy.premierleague.com/entry/669657/event/1)| [Matthew French](https://fantasy.premierleague.com/entry/669657/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 28.5% |
+| 56 | [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/event/1)| [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 2 | 5832886 | Haaland (0) | 1/12 | 2.0 | 19.0% |
+| 57 | [FC Lokomotiv Margate](https://fantasy.premierleague.com/entry/4376362/event/1)| [Sam Watkins](https://fantasy.premierleague.com/entry/4376362/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 19.2% |
+| 58 | [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 0 | 7152730 | Haaland (0) | 0/12 | 0 | 15.8% |
+| 59 | [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history) | 0 | 7152730 | Havertz (0) | 0/12 | 0 | 8.2% |
+| 60 | [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1)| [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 0 | 7152730 | Haaland (0) | 0/12 | 0 | 17.9% |
+| 61 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 0 | 7152730 | Vardy (0) | 0/12 | 0 | 8.9% |
+| 62 | [Rubber Digne Rapids](https://fantasy.premierleague.com/entry/2334854/event/1)| [Adam Fenton](https://fantasy.premierleague.com/entry/2334854/history) | 0 | 7152730 | Salah (0) | 0/12 | 0 | 16.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 11:55:40, (GW1)
+Accurate as of 2022-08-06 12:00:33, (GW1)
 
