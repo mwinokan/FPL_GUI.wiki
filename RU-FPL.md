@@ -38,7 +38,7 @@
 | 7 | [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1)| [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 15 | 1334944 | Jesus (4) | 4/12 | 3.8 | 25.2% |
 | 8 | [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1)| [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history) | 14 | 1541754 | Salah (0) | 3/12 | 4.7 | 27.6% |
 | 9 | [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history) | 14 | 1541754 | Son (0) | 2/12 | 7.0 | 21.9% |
-| 10 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 23.7% |
+| 10 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 23.6% |
 | 11 | [Garnacho cheese](https://fantasy.premierleague.com/entry/2265993/event/1)| [Joseph Cortvriend](https://fantasy.premierleague.com/entry/2265993/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 29.4% |
 | 12 | [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1)| [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history) | 10 | 2631719 | Haaland (0) | 3/12 | 3.3 | 14.2% |
 | 13 | [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 24.0% |
@@ -52,5 +52,5 @@
 | 21 | [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1)| [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history) | 0 | 7152730 | Salah (0) | 0/12 | 0 | 28.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 10:54:50, (GW1)
+Accurate as of 2022-08-06 11:14:04, (GW1)
 

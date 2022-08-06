@@ -27,11 +27,11 @@
 | 2 | [Mighty Tigers](https://fantasy.premierleague.com/entry/1926251/event/1)| [Jeremy Connell](https://fantasy.premierleague.com/entry/1926251/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 29.6% |
 | 3 | [Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/event/1)| [Ben Shaw](https://fantasy.premierleague.com/entry/682992/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 28.2% |
 | 4 | [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/event/1)| [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 33.5% |
-| 5 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 33.0% |
+| 5 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 32.9% |
 | 6 | [Nintendo Dias](https://fantasy.premierleague.com/entry/115216/event/1)| [Oscar Murphy](https://fantasy.premierleague.com/entry/115216/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 26.8% |
 | 7 | [Lord of the Ings](https://fantasy.premierleague.com/entry/6653126/event/1)| [Ben Carter](https://fantasy.premierleague.com/entry/6653126/history) | 15 | 1334944 | Son (0) | 3/12 | 5.0 | 16.4% |
 | 8 | [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 14 | 1541754 | Salah (0) | 2/12 | 7.0 | 22.6% |
-| 9 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 23.7% |
+| 9 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 23.6% |
 | 10 | [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1)| [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 13 | 2001733 | Antonio (0) | 2/12 | 6.5 | 16.2% |
 | 11 | [Fidler utd](https://fantasy.premierleague.com/entry/2516368/event/1)| [Jack Fidler](https://fantasy.premierleague.com/entry/2516368/history) | 12 | 2214546 | Son (0) | 2/12 | 6.0 | 21.2% |
 | 12 | [Chun Chums FC](https://fantasy.premierleague.com/entry/3917045/event/1)| [Chun Lee](https://fantasy.premierleague.com/entry/3917045/history) | 11 | 2432086 | Salah (0) | 3/12 | 3.7 | 22.8% |
@@ -49,5 +49,5 @@
 | 24 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 0 | 7152730 | Vardy (0) | 0/12 | 0 | 8.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 10:54:50, (GW1)
+Accurate as of 2022-08-06 11:14:04, (GW1)
 

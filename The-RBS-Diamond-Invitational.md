@@ -20,7 +20,7 @@
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history) | 22 | 56997 | Salah (0) | 3/12 | 7.3 | 31.4% |
-| 2 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 33.0% |
+| 2 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 32.9% |
 | 3 | [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 28.4% |
 | 4 | [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 13 | 2001733 | Son (0) | 3/12 | 4.3 | 28.9% |
 | 5 | [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 10 | 2631719 | Jesus (4) | 3/12 | 3.3 | 26.8% |
@@ -31,5 +31,5 @@
 | 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 21.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 10:54:50, (GW1)
+Accurate as of 2022-08-06 11:14:04, (GW1)
 

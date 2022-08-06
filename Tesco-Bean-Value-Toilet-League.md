@@ -30,7 +30,7 @@
 | 5 | [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1)| [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history) | 17 | 668360 | De Bruyne (0) | 3/12 | 5.7 | 15.6% |
 | 6 | [Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1)| [Aldo Ventresca](https://fantasy.premierleague.com/entry/5250876/history) | 17 | 668360 | Salah (0) | 2/16 | 8.5 | 18.4% |
 | 7 | [Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/event/1)| [Ben Shaw](https://fantasy.premierleague.com/entry/682992/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 28.2% |
-| 8 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 33.0% |
+| 8 | [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 32.9% |
 | 9 | [ABCDE FC](https://fantasy.premierleague.com/entry/71985/event/1)| [Ben Pelling](https://fantasy.premierleague.com/entry/71985/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 30.6% |
 | 10 | [Baedegaard](https://fantasy.premierleague.com/entry/105722/event/1)| [Owen Wilmot](https://fantasy.premierleague.com/entry/105722/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 31.5% |
 | 11 | [Quiequam & Carry On](https://fantasy.premierleague.com/entry/4542423/event/1)| [Reece Smith](https://fantasy.premierleague.com/entry/4542423/history) | 16 | 857312 | Jesus (4) | 3/12 | 5.3 | 17.6% |
@@ -41,7 +41,7 @@
 | 16 | [I love fantasy fc](https://fantasy.premierleague.com/entry/5870020/event/1)| [Millie Groom](https://fantasy.premierleague.com/entry/5870020/history) | 12 | 2214546 | Salah (0) | 4/12 | 3.0 | 26.3% |
 | 17 | [whoop your kane diaz](https://fantasy.premierleague.com/entry/2312649/event/1)| [Matthew Phillips](https://fantasy.premierleague.com/entry/2312649/history) | 12 | 2214546 | Kane (0) | 1/12 | 12.0 | 19.0% |
 | 18 | [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1)| [Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history) | 10 | 2631719 | Kane (0) | 2/12 | 5.0 | 30.0% |
-| 19 | [Your Mum](https://fantasy.premierleague.com/entry/1050000/event/1)| [James White](https://fantasy.premierleague.com/entry/1050000/history) | 10 | 2631719 | Haaland (0) | 2/12 | 5.0 | 29.1% |
+| 19 | [Your Mum](https://fantasy.premierleague.com/entry/1050000/event/1)| [James White](https://fantasy.premierleague.com/entry/1050000/history) | 10 | 2631719 | Haaland (0) | 2/12 | 5.0 | 29.0% |
 | 20 | [Another easy W](https://fantasy.premierleague.com/entry/1629225/event/1)| [Kieran Sabine](https://fantasy.premierleague.com/entry/1629225/history) | 10 | 2631719 | Kane (0) | 2/12 | 5.0 | 28.2% |
 | 21 | [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1)| [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 32.8% |
 | 22 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.4% |
@@ -54,7 +54,7 @@
 | 29 | [Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/event/1)| [Patrick Fitzgerald](https://fantasy.premierleague.com/entry/1242439/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.2% |
 | 30 | [Pegs11](https://fantasy.premierleague.com/entry/7682086/event/1)| [Liam Pegler](https://fantasy.premierleague.com/entry/7682086/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 22.0% |
 | 31 | [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1)| [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 9 | 3476106 | Jesus (4) | 3/12 | 3.0 | 16.8% |
-| 32 | [Malt Shovel](https://fantasy.premierleague.com/entry/4620326/event/1)| [Jamie Gibbons](https://fantasy.premierleague.com/entry/4620326/history) | 9 | 3476106 | Son (0) | 2/12 | 4.5 | 22.8% |
+| 32 | [Malt Shovel](https://fantasy.premierleague.com/entry/4620326/event/1)| [Jamie Gibbons](https://fantasy.premierleague.com/entry/4620326/history) | 9 | 3476106 | Son (0) | 2/12 | 4.5 | 22.7% |
 | 33 | [Hell’s Angels](https://fantasy.premierleague.com/entry/2186211/event/1)| [Helen Bamford](https://fantasy.premierleague.com/entry/2186211/history) | 9 | 3476106 | Salah (0) | 2/12 | 4.5 | 21.1% |
 | 34 | [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 8 | 3686055 | Salah (0) | 2/12 | 4.0 | 31.8% |
 | 35 | [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1)| [Lauren Sloan](https://fantasy.premierleague.com/entry/4887593/history) | 8 | 3686055 | Salah (0) | 1/12 | 8.0 | 18.9% |
@@ -62,7 +62,7 @@
 | 37 | [Lingardium Leviosa](https://fantasy.premierleague.com/entry/771614/event/1)| [Daniel Cornwall](https://fantasy.premierleague.com/entry/771614/history) | 7 | 4459526 | Salah (0) | 2/12 | 3.5 | 19.3% |
 | 38 | [swaggy’s bois](https://fantasy.premierleague.com/entry/7545553/event/1)| [Priam Ghatak](https://fantasy.premierleague.com/entry/7545553/history) | 7 | 4459526 | Salah (0) | 2/12 | 3.5 | 21.0% |
 | 39 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 7 | 4459526 | Haaland (0) | 1/12 | 7.0 | 15.4% |
-| 40 | [Chicken Tackle](https://fantasy.premierleague.com/entry/7071106/event/1)| [Hannah Beaumont](https://fantasy.premierleague.com/entry/7071106/history) | 6 | 4736484 | Salah (0) | 1/12 | 6.0 | 25.9% |
+| 40 | [Chicken Tackle](https://fantasy.premierleague.com/entry/7071106/event/1)| [Hannah Beaumont](https://fantasy.premierleague.com/entry/7071106/history) | 6 | 4736484 | Salah (0) | 1/12 | 6.0 | 25.8% |
 | 41 | [Cheese fc](https://fantasy.premierleague.com/entry/748795/event/1)| [Edward Capper](https://fantasy.premierleague.com/entry/748795/history) | 5 | 4990773 | Salah (0) | 1/12 | 5.0 | 16.3% |
 | 42 | [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 5 | 4990773 | Salah (0) | 2/12 | 2.5 | 28.5% |
 | 43 | [Ur mum? 11/10, peng!](https://fantasy.premierleague.com/entry/1391450/event/1)| [Ryan Mugnier](https://fantasy.premierleague.com/entry/1391450/history) | 5 | 4990773 | Son (0) | 2/12 | 2.5 | 25.7% |
@@ -75,5 +75,5 @@
 | 50 | [Take me as I ten hag](https://fantasy.premierleague.com/entry/4940906/event/1)| [Holly Bradburn](https://fantasy.premierleague.com/entry/4940906/history) | 3 | 5660482 | Son (0) | 2/12 | 1.5 | 16.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 10:54:50, (GW1)
+Accurate as of 2022-08-06 11:14:04, (GW1)
 
