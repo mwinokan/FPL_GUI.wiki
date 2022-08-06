@@ -27,8 +27,8 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 50 | 1984492 | Salah (24) | 10/12 | 5.0 | 31.2% |
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 45 | 3046661 | Salah (24) | 9/12 | 5.0 | 29.8% |
 | 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NikhilThapar.png]] [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 39 | 4254400 | Salah (24) | 7/12 | 5.6 | 30.0% |
-| 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 25 | 6570839 | Kane (4) | 9/12 | 2.8 | 11.5% |
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 25 | 6570839 | Kane (4) | 9/12 | 2.8 | 11.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:16:29, (GW1)
+Accurate as of 2022-08-07 00:22:59, (GW1)
 

@@ -43,8 +43,8 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 19 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1)| [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 35 | 4988357 | Jesus (4) | 11/12 | 3.2 | 25.0% |
 | 20 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TobyHaworth.png]] [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1)| [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history) | 33 | 5330698 | Haaland (0) | 7/12 | 4.7 | 14.2% |
 | 21 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JohnSimpson.png]] [It's coming Holmes](https://fantasy.premierleague.com/entry/3366325/event/1)| [John Simpson](https://fantasy.premierleague.com/entry/3366325/history) | 27 | 6289717 | Haaland (0) | 7/12 | 3.9 | 27.9% |
-| 22 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history) | 24 | 6703274 | Jesus (6) **TC**| 9/13 | 2.7 | 17.2% |
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history) | 24 | 6703274 | Jesus (6) **TC**| 9/13 | 2.7 | 17.2% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:16:29, (GW1)
+Accurate as of 2022-08-07 00:22:59, (GW1)
 
