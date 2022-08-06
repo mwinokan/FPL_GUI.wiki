@@ -4,7 +4,7 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
 
-### 🤓 GW1 Nerd (most template)
+### 🤓 GW1 Nerd (Most Template Team)
 [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 ### 🎓 GW1 Innovator (Least Template Team)
 [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
@@ -28,8 +28,8 @@
 | 7 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.4% |
 | 8 | [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 8 | 3686055 | Salah (0) | 2/12 | 4.0 | 31.8% |
 | 9 | [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 5 | 4990773 | Salah (0) | 2/12 | 2.5 | 28.5% |
-| 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 21.2% |
+| 10 | [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 21.1% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:00:33, (GW1)
+Accurate as of 2022-08-06 12:23:55, (GW1)
 

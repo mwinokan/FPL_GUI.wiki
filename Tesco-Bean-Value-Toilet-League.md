@@ -14,7 +14,7 @@
 
 [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) [(james cushen)](https://fantasy.premierleague.com/entry/1193508/history)
 
-### 🤓 GW1 Nerd (most template)
+### 🤓 GW1 Nerd (Most Template Team)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 GW1 Innovator (Least Template Team)
 [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) [(Jacob Clipsham)](https://fantasy.premierleague.com/entry/3677532/history)
@@ -48,7 +48,7 @@
 | 17 | [whoop your kane diaz](https://fantasy.premierleague.com/entry/2312649/event/1)| [Matthew Phillips](https://fantasy.premierleague.com/entry/2312649/history) | 12 | 2214546 | Kane (0) | 1/12 | 12.0 | 19.0% |
 | 18 | [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1)| [Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history) | 10 | 2631719 | Kane (0) | 2/12 | 5.0 | 30.0% |
 | 19 | [Your Mum](https://fantasy.premierleague.com/entry/1050000/event/1)| [James White](https://fantasy.premierleague.com/entry/1050000/history) | 10 | 2631719 | Haaland (0) | 2/12 | 5.0 | 29.0% |
-| 20 | [Another easy W](https://fantasy.premierleague.com/entry/1629225/event/1)| [Kieran Sabine](https://fantasy.premierleague.com/entry/1629225/history) | 10 | 2631719 | Kane (0) | 2/12 | 5.0 | 28.2% |
+| 20 | [Another easy W](https://fantasy.premierleague.com/entry/1629225/event/1)| [Kieran Sabine](https://fantasy.premierleague.com/entry/1629225/history) | 10 | 2631719 | Kane (0) | 2/12 | 5.0 | 28.1% |
 | 21 | [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1)| [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 32.8% |
 | 22 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.4% |
 | 23 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 30.0% |
@@ -65,7 +65,7 @@
 | 34 | [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 8 | 3686055 | Salah (0) | 2/12 | 4.0 | 31.8% |
 | 35 | [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1)| [Lauren Sloan](https://fantasy.premierleague.com/entry/4887593/history) | 8 | 3686055 | Salah (0) | 1/12 | 8.0 | 18.9% |
 | 36 | [Lingardium Leviosa](https://fantasy.premierleague.com/entry/1842396/event/1)| [James Leaper](https://fantasy.premierleague.com/entry/1842396/history) | 8 | 3686055 | Salah (0) | 2/12 | 4.0 | 31.9% |
-| 37 | [Lingardium Leviosa](https://fantasy.premierleague.com/entry/771614/event/1)| [Daniel Cornwall](https://fantasy.premierleague.com/entry/771614/history) | 7 | 4459526 | Salah (0) | 2/12 | 3.5 | 19.3% |
+| 37 | [Lingardium Leviosa](https://fantasy.premierleague.com/entry/771614/event/1)| [Daniel Cornwall](https://fantasy.premierleague.com/entry/771614/history) | 7 | 4459526 | Salah (0) | 2/12 | 3.5 | 19.2% |
 | 38 | [swaggy’s bois](https://fantasy.premierleague.com/entry/7545553/event/1)| [Priam Ghatak](https://fantasy.premierleague.com/entry/7545553/history) | 7 | 4459526 | Salah (0) | 2/12 | 3.5 | 21.0% |
 | 39 | [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 7 | 4459526 | Haaland (0) | 1/12 | 7.0 | 15.4% |
 | 40 | [Chicken Tackle](https://fantasy.premierleague.com/entry/7071106/event/1)| [Hannah Beaumont](https://fantasy.premierleague.com/entry/7071106/history) | 6 | 4736484 | Salah (0) | 1/12 | 6.0 | 25.8% |
@@ -93,5 +93,5 @@
 | 62 | [Rubber Digne Rapids](https://fantasy.premierleague.com/entry/2334854/event/1)| [Adam Fenton](https://fantasy.premierleague.com/entry/2334854/history) | 0 | 7152730 | Salah (0) | 0/12 | 0 | 16.0% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:00:33, (GW1)
+Accurate as of 2022-08-06 12:23:55, (GW1)
 

@@ -8,7 +8,7 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
 
-### 🤓 GW1 Nerd (most template)
+### 🤓 GW1 Nerd (Most Template Team)
 [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 GW1 Innovator (Least Template Team)
 [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
@@ -26,10 +26,10 @@
 | 1 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 31.4% |
 | 2 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 30.0% |
 | 3 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 34.9% |
-| 4 | [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 5 | 4990773 | Salah (0) | 2/12 | 2.5 | 30.3% |
+| 4 | [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 5 | 4990773 | Salah (0) | 2/12 | 2.5 | 30.2% |
 | 5 | [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 2 | 5832886 | Salah (0) | 1/12 | 2.0 | 24.5% |
 | 6 | [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 0 | 7152730 | Kane (0) | 0/12 | 0 | 11.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:00:33, (GW1)
+Accurate as of 2022-08-06 12:23:55, (GW1)
 

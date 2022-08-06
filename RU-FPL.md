@@ -14,7 +14,7 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1) [(Harry Mutton)](https://fantasy.premierleague.com/entry/2705872/history)
 
-### 🤓 GW1 Nerd (most template)
+### 🤓 GW1 Nerd (Most Template Team)
 [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1) [(Thawn Hatzaw)](https://fantasy.premierleague.com/entry/6675515/history)
 ### 🎓 GW1 Innovator (Least Template Team)
 [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [(Toby Haworth)](https://fantasy.premierleague.com/entry/1560950/history)
@@ -31,7 +31,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [On The Beach](https://fantasy.premierleague.com/entry/1066335/event/1)| [George Roberts](https://fantasy.premierleague.com/entry/1066335/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 33.9% |
 | 2 | [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1)| [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 34.1% |
-| 3 | [AFC Richmond](https://fantasy.premierleague.com/entry/50823/event/1)| [William Golightly](https://fantasy.premierleague.com/entry/50823/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 31.8% |
+| 3 | [AFC Richmond](https://fantasy.premierleague.com/entry/50823/event/1)| [William Golightly](https://fantasy.premierleague.com/entry/50823/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 31.7% |
 | 4 | [Atlénico Haman](https://fantasy.premierleague.com/entry/5416184/event/1)| [Nick Harman](https://fantasy.premierleague.com/entry/5416184/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 30.1% |
 | 5 | [Klipperty Klopperty](https://fantasy.premierleague.com/entry/6488445/event/1)| [Philip Surplice](https://fantasy.premierleague.com/entry/6488445/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 31.0% |
 | 6 | [*Insert Name Here*](https://fantasy.premierleague.com/entry/1542579/event/1)| [Jordan Hookins](https://fantasy.premierleague.com/entry/1542579/history) | 16 | 857312 | Salah (0) | 3/12 | 5.3 | 30.5% |
@@ -41,8 +41,8 @@
 | 10 | [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1)| [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 13 | 2001733 | Salah (0) | 3/12 | 4.3 | 23.6% |
 | 11 | [Garnacho cheese](https://fantasy.premierleague.com/entry/2265993/event/1)| [Joseph Cortvriend](https://fantasy.premierleague.com/entry/2265993/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 29.4% |
 | 12 | [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1)| [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history) | 10 | 2631719 | Haaland (0) | 3/12 | 3.3 | 14.2% |
-| 13 | [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 24.0% |
-| 14 | [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1)| [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 34.5% |
+| 13 | [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 23.9% |
+| 14 | [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1)| [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 34.4% |
 | 15 | [Kengni score though?](https://fantasy.premierleague.com/entry/7441635/event/1)| [Ruth Cawdron](https://fantasy.premierleague.com/entry/7441635/history) | 10 | 2631719 | Salah (0) | 2/12 | 5.0 | 32.1% |
 | 16 | [It's coming Holmes](https://fantasy.premierleague.com/entry/3366325/event/1)| [John Simpson](https://fantasy.premierleague.com/entry/3366325/history) | 8 | 3686055 | Haaland (0) | 2/12 | 4.0 | 28.1% |
 | 17 | [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history) | 8 | 3686055 | Darwin (0) | 2/12 | 4.0 | 26.0% |
@@ -52,5 +52,5 @@
 | 21 | [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1)| [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history) | 0 | 7152730 | Salah (0) | 0/12 | 0 | 28.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:00:33, (GW1)
+Accurate as of 2022-08-06 12:23:55, (GW1)
 

@@ -8,7 +8,7 @@
 
 [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1) [(Louis Hall)](https://fantasy.premierleague.com/entry/3012296/history)
 
-### 🤓 GW1 Nerd (most template)
+### 🤓 GW1 Nerd (Most Template Team)
 [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
 ### 🎓 GW1 Innovator (Least Template Team)
 [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
@@ -49,5 +49,5 @@
 | 24 | [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 0 | 7152730 | Vardy (0) | 0/12 | 0 | 8.9% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 12:00:33, (GW1)
+Accurate as of 2022-08-06 12:23:55, (GW1)
 
