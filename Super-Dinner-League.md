@@ -15,11 +15,11 @@
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
-| Captain | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png|alt='kit']]Salah (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png|alt='kit']]Kane (16.7%)|
-| Goalkeepers | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png|alt='kit']]Ward (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png|alt='kit']]Ederson (16.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png|alt='kit']]Raya (16.7%)|
-| Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png|alt='kit']]Alexander-Arnold (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Nott'm Forest.png|alt='kit']]N.Williams (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png|alt='kit']]Cancelo (66.7%)|
-| Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png|alt='kit']]Salah (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png|alt='kit']]Andreas (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png|alt='kit']]Martinelli (50.0%)|
-| Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png|alt='kit']]Jesus (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png|alt='kit']]Kane (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png|alt='kit']]Haaland (50.0%)|
+| Captain | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]]Salah (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]]Kane (16.7%)|
+| Goalkeepers | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]]Ward (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]]Ederson (16.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]]Raya (16.7%)|
+| Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]]Alexander-Arnold (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Nott'm Forest.png]]N.Williams (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]]Cancelo (66.7%)|
+| Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]]Salah (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]]Andreas (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]]Martinelli (50.0%)|
+| Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]]Jesus (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]]Kane (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]]Haaland (50.0%)|
 ## League Table:
 | Position | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -31,5 +31,5 @@
 | 6 | [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 0 | 7152730 | Kane (0) | 0/12 | 0 | 11.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 10:44:40, (GW1)
+Accurate as of 2022-08-06 10:46:14, (GW1)
 
