@@ -1,5 +1,5 @@
 ### 👑 GW1 King (Best GW Score)
-[Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
+[Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1) [(Ethan Barker)](https://fantasy.premierleague.com/entry/1105564/history)
 
 ### 🐓 GW1 Cock (Worst GW Score)
 [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) [(Matthew Wiggins)](https://fantasy.premierleague.com/entry/2778113/history)
@@ -19,17 +19,17 @@
 ## League Table:
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history) | 45 | 56997 | Salah (20) | 7/12 | 6.4 | 31.4% |
-| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 42 | 2001733 | Salah (20) | 7/12 | 6.0 | 28.3% |
-| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 37 | 857312 | Salah (20) | 6/12 | 6.2 | 32.9% |
-| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ThomasAllan.png]] [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1)| [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 33 | 2631719 | Salah (20) | 6/12 | 5.5 | 32.7% |
-| 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 31 | 2631719 | Salah (20) | 5/12 | 6.2 | 31.4% |
-| 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HoratioTurner.png]] [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 30 | 3686055 | Salah (20) | 6/12 | 5.0 | 31.7% |
-| 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png]] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 30 | 5832886 | Salah (20) | 4/12 | 7.5 | 21.1% |
-| 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 28 | 4990773 | Salah (20) | 6/12 | 4.7 | 28.4% |
-| 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png]] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 24 | 2001733 | Son (0) | 5/12 | 4.8 | 28.8% |
-| 10 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 19 | 2631719 | Jesus (4) | 5/12 | 3.8 | 26.8% |
+| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 48 | 519356 | Salah (20) | 9/12 | 5.3 | 28.3% |
+| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history) | 47 | 633613 | Salah (20) | 9/12 | 5.2 | 31.3% |
+| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 44 | 1052259 | Salah (20) | 8/12 | 5.5 | 32.8% |
+| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ThomasAllan.png]] [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1)| [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 43 | 1217195 | Salah (20) | 9/12 | 4.8 | 32.7% |
+| 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png]] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 42 | 1401171 | Salah (20) | 8/12 | 5.2 | 21.2% |
+| 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 36 | 2791534 | Salah (20) | 8/12 | 4.5 | 31.3% |
+| 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HoratioTurner.png]] [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1)| [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 36 | 2791534 | Salah (20) | 9/12 | 4.0 | 31.6% |
+| 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 35 | 3073493 | Salah (20) | 9/12 | 3.9 | 28.4% |
+| 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png]] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 35 | 3073493 | Son (10) | 8/12 | 4.4 | 28.8% |
+| 10 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 24 | 5509735 | Jesus (4) | 8/12 | 3.0 | 26.7% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 14:13:31, (GW1)
+Accurate as of 2022-08-06 17:17:59, (GW1)
 
