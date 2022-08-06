@@ -21,13 +21,13 @@
 ## League Table:
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 24 | 2631719 | Salah (10) | 6/12 | 4.0 | 30.0% |
-| 2 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 24 | 2631719 | Salah (10) | 6/12 | 4.0 | 34.8% |
-| 3 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 22 | 2631719 | Salah (10) | 5/12 | 4.4 | 31.4% |
-| 4 | [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 17 | 4990773 | Salah (10) | 5/12 | 3.4 | 30.2% |
-| 5 | [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 14 | 5832886 | Salah (10) | 4/12 | 3.5 | 24.5% |
+| 1 | [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 22 | 2631719 | Salah (10) | 6/12 | 3.7 | 30.0% |
+| 2 | [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 22 | 2631719 | Salah (10) | 6/12 | 3.7 | 34.8% |
+| 3 | [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 21 | 2631719 | Salah (10) | 5/12 | 4.2 | 31.4% |
+| 4 | [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 16 | 4990773 | Salah (10) | 5/12 | 3.2 | 30.2% |
+| 5 | [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 13 | 5832886 | Salah (10) | 4/12 | 3.2 | 24.5% |
 | 6 | [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 0 | 7152730 | Kane (0) | 0/12 | 0 | 11.5% |
 ## Graphs:
 [[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-06 14:00:09, (GW1)
+Accurate as of 2022-08-06 14:06:23, (GW1)
 
