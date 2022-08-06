@@ -30,7 +30,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 46 | 2830732 | Salah (24) | 11/12 | 4.2 | 28.3% |
 | 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png]] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 44 | 3269315 | Son (10) | 9/12 | 4.9 | 28.7% |
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 35 | 4988357 | Jesus (4) | 10/12 | 3.5 | 26.6% |
-## Graphs:
-[[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:22:59, (GW1)
+
+
+Accurate as of 2022-08-07 00:25:00, (GW1)
 

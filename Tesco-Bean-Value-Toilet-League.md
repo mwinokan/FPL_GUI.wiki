@@ -83,7 +83,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 61 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TaylorCousins.png]] [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1)| [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 14 | 7588365 | Haaland (0) | 7/12 | 2.0 | 17.7% |
 | 62 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 11 | 7699563 | Haaland (0) | 3/12 | 3.7 | 15.3% |
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenjaminWilliams.png]] [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/event/1)| [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 10 | 7724942 | Haaland (0) | 5/12 | 2.0 | 18.9% |
-## Graphs:
-[[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:22:59, (GW1)
+
+
+Accurate as of 2022-08-07 00:25:00, (GW1)
 

@@ -44,7 +44,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 22 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1)| [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 23 | 6830187 | Antonio (0) | 7/12 | 3.3 | 16.0% |
 | 23 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TomNewitt.png]] [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1)| [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 19 | 7253162 | Vardy (0) | 4/12 | 4.8 | 8.9% |
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 11 | 7699563 | Haaland (0) | 3/12 | 3.7 | 15.3% |
-## Graphs:
-[[https://github.com/mwinokan/FPL_GUI/blob/main/images/None|alt=graph_past_rank]]
-Accurate as of 2022-08-07 00:22:59, (GW1)
+
+
+Accurate as of 2022-08-07 00:25:00, (GW1)
 
