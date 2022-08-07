@@ -22,13 +22,13 @@
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 52 | 1589041 | Salah (24) | 9/12 | 5.8 | 24.3% |
-| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 52 | 1589041 | Salah (24) | 9/12 | 5.8 | 34.7% |
-| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 50 | 1984492 | Salah (24) | 10/12 | 5.0 | 31.2% |
-| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 45 | 3046661 | Salah (24) | 9/12 | 5.0 | 29.8% |
-| 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NikhilThapar.png]] [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 39 | 4254400 | Salah (24) | 7/12 | 5.6 | 30.0% |
-| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 25 | 6570839 | Kane (4) | 9/12 | 2.8 | 11.5% |
+| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 53 | 1589041 | Salah (24) | 10/12 | 5.3 | 24.2% |
+| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 53 | 1589041 | Salah (24) | 10/12 | 5.3 | 34.6% |
+| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 50 | 1984492 | Salah (24) | 10/12 | 5.0 | 31.1% |
+| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 46 | 3046661 | Salah (24) | 10/12 | 4.6 | 29.7% |
+| 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NikhilThapar.png]] [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 40 | 4254400 | Salah (24) | 8/12 | 5.0 | 30.0% |
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 26 | 6570839 | Kane (4) | 10/12 | 2.6 | 11.5% |
 
 
-Accurate as of 2022-08-07 00:25:00, (GW1)
+Accurate as of 2022-08-07 14:49:34, (GW1)
 
