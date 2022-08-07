@@ -17,11 +17,13 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (90.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (50.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Aston Villa.png]] Bailey (40.0%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (100.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (40.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin (30.0%)|
 ## Killer League Differentials:
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko 12pts [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) ([Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton 6pts [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) ([Ed Lees](https://fantasy.premierleague.com/entry/1731530/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] White 5pts [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) ([Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son 5pts (C)  [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) ([Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Trippier 7pts [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) ([Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history))
+| Player | Points | Team | Manager |
+| --- | --- | --- | --- |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]]| Zinchenko 12pts| [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| ([Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Joelinton 6pts| [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| ([Ed Lees](https://fantasy.premierleague.com/entry/1731530/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]]| White 5pts| [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| ([Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]]| Son 10pts (C) | [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1)| ([Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Trippier 7pts| [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1)| ([Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history))|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -38,5 +40,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 36 | 5375153 | Jesus (4) | 12/12 | 3.0 | 26.5% |
 
 
-Accurate as of 2022-08-07 17:43:05, (GW1)
+Accurate as of 2022-08-07 17:49:37, (GW1)
 

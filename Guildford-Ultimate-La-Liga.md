@@ -17,11 +17,13 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (37.5%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (33.3%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.8%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (25.0%)|
 ## Killer League Differentials:
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Mitrović 13pts [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) ([james cushen](https://fantasy.premierleague.com/entry/1193508/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney 6pts (C)  [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1) ([Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall 7pts [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) ([Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Pope 6pts [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) ([Ben Robins](https://fantasy.premierleague.com/entry/6222079/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Koulibaly 6pts [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) ([Ben Robins](https://fantasy.premierleague.com/entry/6222079/history))
+| Player | Points | Team | Manager |
+| --- | --- | --- | --- |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]]| Mitrović 13pts| [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| ([james cushen](https://fantasy.premierleague.com/entry/1193508/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]]| Toney 12pts (C) | [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1)| ([Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]]| Dewsbury-Hall 7pts| [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| ([Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Pope 6pts| [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| ([Ben Robins](https://fantasy.premierleague.com/entry/6222079/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]]| Koulibaly 6pts| [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| ([Ben Robins](https://fantasy.premierleague.com/entry/6222079/history))|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -52,5 +54,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1)| [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 28 | 7629192 | Haaland (10) | 9/12 | 3.1 | 15.3% |
 
 
-Accurate as of 2022-08-07 17:43:05, (GW1)
+Accurate as of 2022-08-07 17:49:37, (GW1)
 

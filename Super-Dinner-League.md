@@ -17,11 +17,13 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (50.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Wolves.png]] Neto (33.3%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (83.3%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (66.7%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (50.0%)|
 ## Killer League Differentials:
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär 15pts [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1) ([Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Trippier 7pts [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) ([Iain L](https://fantasy.premierleague.com/entry/208658/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Mendy 7pts [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) ([Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Koulibaly 6pts [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) ([Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son 5pts [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1) ([Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history))
+| Player | Points | Team | Manager |
+| --- | --- | --- | --- |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Schär 15pts| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| ([Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Trippier 7pts| [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| ([Iain L](https://fantasy.premierleague.com/entry/208658/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]]| Mendy 7pts| [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| ([Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]]| Koulibaly 6pts| [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| ([Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]]| Son 5pts| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| ([Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history))|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -34,5 +36,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 33 | 6500479 | Kane (4) | 12/12 | 2.8 | 11.5% |
 
 
-Accurate as of 2022-08-07 17:43:05, (GW1)
+Accurate as of 2022-08-07 17:49:37, (GW1)
 

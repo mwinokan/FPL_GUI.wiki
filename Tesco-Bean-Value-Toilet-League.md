@@ -17,11 +17,13 @@
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (65.1%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (34.9%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Luis Díaz (25.4%)|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (76.2%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (46.0%)| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (36.5%)|
 ## Killer League Differentials:
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär 15pts [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) ([Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Mitrović 13pts [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) ([james cushen](https://fantasy.premierleague.com/entry/1193508/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Wolves.png]] Podence 10pts [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1) ([Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Targett 8pts [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1) ([Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history))
-* [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall 7pts [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1) ([Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history))
+| Player | Points | Team | Manager |
+| --- | --- | --- | --- |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Schär 15pts| [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| ([Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]]| Mitrović 13pts| [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| ([james cushen](https://fantasy.premierleague.com/entry/1193508/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Wolves.png]]| Podence 10pts| [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1)| ([Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Targett 8pts| [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1)| ([Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]]| Dewsbury-Hall 7pts| [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1)| ([Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history))|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -91,5 +93,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1)| [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 19 | 7469028 | Kane (4) | 10/12 | 1.9 | 14.5% |
 
 
-Accurate as of 2022-08-07 17:43:05, (GW1)
+Accurate as of 2022-08-07 17:49:37, (GW1)
 
