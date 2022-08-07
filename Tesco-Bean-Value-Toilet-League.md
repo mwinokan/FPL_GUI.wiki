@@ -85,5 +85,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenjaminWilliams.png]] [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/event/1)| [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 17 | 7724588 | Haaland (2) | 11/12 | 1.5 | 18.8% |
 
 
-Accurate as of 2022-08-07 17:01:43, (GW1)
+Accurate as of 2022-08-07 17:04:06, (GW1)
 

@@ -32,5 +32,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 37 | 5375153 | Jesus (4) | 12/12 | 3.1 | 26.5% |
 
 
-Accurate as of 2022-08-07 17:01:43, (GW1)
+Accurate as of 2022-08-07 17:04:06, (GW1)
 
