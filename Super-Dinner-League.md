@@ -19,22 +19,22 @@
 ## Killer League Differentials:
 | Player | Points | Team | Manager |
 | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Schär 15pts| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| ([Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history))|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]]| Trippier 7pts| [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| ([Iain L](https://fantasy.premierleague.com/entry/208658/history))|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]]| Mendy 7pts| [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| ([Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history))|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]]| Koulibaly 6pts| [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| ([Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history))|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]]| Son 5pts| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| ([Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history))|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär | 15| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Trippier | 7| [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Mendy | 7| [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Ederson | 6| [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history)|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 59 | 1475751 | Salah (24) | 12/12 | 4.9 | 34.6% |
-| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 56 | 1291029 | Salah (24) | 12/12 | 4.7 | 24.2% |
-| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 51 | 2326581 | Salah (24) | 12/12 | 4.2 | 31.1% |
-| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NikhilThapar.png]] [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 49 | 4074187 | Salah (24) | 12/12 | 4.1 | 29.9% |
-| 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 48 | 3009429 | Salah (24) | 12/12 | 4.0 | 29.6% |
-| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 33 | 6500479 | Kane (4) | 12/12 | 2.8 | 11.5% |
+| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 65 | 1475751 | Salah (24) | 12/12 | 5.4 | 34.6% |
+| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history) | 61 | 1291029 | Salah (24) | 12/12 | 5.1 | 24.2% |
+| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 61 | 2326581 | Salah (24) | 12/12 | 5.1 | 31.1% |
+| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NikhilThapar.png]] [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1)| [Nikhil Thapar](https://fantasy.premierleague.com/entry/1822004/history) | 57 | 4074187 | Salah (24) | 12/12 | 4.8 | 29.9% |
+| 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1)| [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 55 | 3009429 | Salah (24) | 12/12 | 4.6 | 29.6% |
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 34 | 6500479 | Kane (4) | 12/12 | 2.8 | 11.5% |
 
 
-Accurate as of 2022-08-07 17:49:37, (GW1)
+Accurate as of 2022-08-07 17:52:18, (GW1)
 
