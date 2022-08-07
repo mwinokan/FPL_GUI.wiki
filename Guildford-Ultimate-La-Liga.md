@@ -19,11 +19,11 @@
 ## Killer League Differentials:
 | Player | Points | Team | Manager |
 | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Mitrović | 13| [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney | 12 (C) | [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1)| [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall | 7| [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Pope | 6| [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Koulibaly | 6| [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Fulham.png]] Mitrović | 13| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/jamescushen.png]] [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1)| [james cushen](https://fantasy.premierleague.com/entry/1193508/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney | 12 (C) | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/GraceAndrews.png]] [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1)| [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall | 7| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdShardlow.png]] [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Pope | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Koulibaly | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history)|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -54,5 +54,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1)| [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 32 | 6500479 | Antonio (2) | 11/12 | 2.9 | 15.8% |
 
 
-Accurate as of 2022-08-07 17:57:25, (GW1)
+Accurate as of 2022-08-07 18:03:03, (GW1)
 

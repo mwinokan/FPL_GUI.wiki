@@ -19,11 +19,11 @@
 ## Killer League Differentials:
 | Player | Points | Team | Manager |
 | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär | 15| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Trippier | 7| [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Mendy | 7| [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Ederson | 6| [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär | 15| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Trippier | 7| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1)| [Iain L](https://fantasy.premierleague.com/entry/208658/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Mendy | 7| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1)| [Ashley Kelly](https://fantasy.premierleague.com/entry/5315889/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Ederson | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1)| [Max Winokan](https://fantasy.premierleague.com/entry/780664/history)|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -36,5 +36,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1)| [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 38 | 6500479 | Kane (4) | 12/12 | 3.2 | 11.5% |
 
 
-Accurate as of 2022-08-07 17:57:25, (GW1)
+Accurate as of 2022-08-07 18:03:03, (GW1)
 

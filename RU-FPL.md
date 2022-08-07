@@ -21,11 +21,11 @@
 ## Killer League Differentials:
 | Player | Points | Team | Manager |
 | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney | 6| [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1)| [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin | 18 (C) | [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Vardy | 5| [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Maddison | 5| [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SamBenians.png]] [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EmilyPeach.png]] [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1)| [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin | 18 (C) | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DavidSimpson.png]] [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Vardy | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AnthonyWilson.png]] [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Maddison | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history)|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | Score | Rank | Captain (Points) | Fixtures Played | Points/fixture | Average Player Selection | 
@@ -54,5 +54,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1)| [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 5375153 | Jesus (4) | 12/12 | 3.1 | 24.8% |
 
 
-Accurate as of 2022-08-07 17:57:25, (GW1)
+Accurate as of 2022-08-07 18:03:03, (GW1)
 
