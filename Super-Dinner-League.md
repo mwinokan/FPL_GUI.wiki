@@ -1,23 +1,23 @@
 # GW1 Awards
 ### 👑 King (Best GW Score)
-**74** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
+**74** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 
 ### 🐓 Cock (Worst GW Score)
-**41** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
+**41** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
 
 ### ⚽️ Massive Goal FC (Most Goals)
-**4** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
+**4** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 
 ### 🦴 Boner (Most Bonus Points)
-**10'** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
+**10'** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🧑‍🔬 Scientist (Best Differential)
-[[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär **15** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1) [(Ashley Kelly)](https://fantasy.premierleague.com/entry/5315889/history)
+[[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär **15** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AshleyKelly.png]] [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1) [(Ashley Kelly)](https://fantasy.premierleague.com/entry/5315889/history)
 ### 🪑 Chair (Least Minutes Played)
-**1046'** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
+**1046'** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
 ### 🤓 Nerd (Most Template Team)
-**28.2%** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
+**28.2%** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 Innovator (Least Template Team)
-**9.6%** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
+**9.6%** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -46,5 +46,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) | [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 41 | 6,874,161 | Kane (4) | 3.4 | 9.6% | £100.0 | 
 
 
-Accurate as of 2022-08-08 15:26:19, (GW1)
+Accurate as of 2022-08-08 15:27:47, (GW1)
 
