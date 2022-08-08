@@ -4,7 +4,9 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 **48** [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) [(Matthew Wiggins)](https://fantasy.premierleague.com/entry/2778113/history)
 
-### 🥊 ASBO (Most carded team)
+### 🪑 GW1 Chair (Least Minutes Played)
+**28.0%** [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
+### 🥊 GW1 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
 
 ### 🤓 GW1 Nerd (Most Template Team)
@@ -38,10 +40,10 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png]] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) | [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 66 | 2,149,169 | Salah (24) | 5.5 | 20.0% | £100.0 | 
 | 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1) | [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 64 | 2,543,361 | Salah (24) | 5.3 | 24.8% | £100.5 | 
 | 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png]] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) | [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 60 | 3,482,942 | Son (10) | 5.0 | 22.3% | £100.0 | 
-| 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) | [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 23.9% | £100.0 | 
+| 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) | [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 24.0% | £100.0 | 
 | 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HoratioTurner.png]] [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1) | [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 55 | 4,586,309 | Salah (24) | 4.6 | 26.3% | £100.0 | 
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.4% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:02:59, (GW1)
+Accurate as of 2022-08-08 14:33:43, (GW1)
 

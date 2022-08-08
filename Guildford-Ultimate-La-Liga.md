@@ -4,6 +4,8 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 **33** [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) [(Brenton Mottershead)](https://fantasy.premierleague.com/entry/5315087/history)
 
+### 🪑 GW1 Chair (Least Minutes Played)
+**29.1%** [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
 ### 🤓 GW1 Nerd (Most Template Team)
 **29.1%** [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -28,7 +30,7 @@
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | Team Value | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | :---: | 
-| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) | [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 83 | 140,874 | Salah (24) | 6.9 | 19.4% | £100.0 | 
+| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) | [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 83 | 140,874 | Salah (24) | 6.9 | 19.5% | £100.0 | 
 | 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) | [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 81 | 205,450 | Salah (24) | 6.8 | 27.0% | £100.0 | 
 | 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdShardlow.png]] [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) | [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 77 **BB** | 465,691 | Salah (24) | 4.8 | 19.3% | £100.0 | 
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) | [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 74 | 742,189 | Salah (24) | 6.2 | 28.1% | £100.0 | 
@@ -41,7 +43,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 11 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/LouisHall.png]] [Louis’ Lions](https://fantasy.premierleague.com/entry/3012296/event/1) | [Louis Hall](https://fantasy.premierleague.com/entry/3012296/history) | 65 | 2,349,412 | Haaland (26) | 5.4 | 18.0% | £100.0 | 
 | 12 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1) | [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 64 | 2,543,361 | Salah (24) | 5.3 | 24.8% | £100.5 | 
 | 13 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TimRoberts.png]] [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1) | [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 63 | 2,753,181 | Salah (24) | 5.2 | 20.9% | £100.0 | 
-| 14 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonnyWeller.png]] [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/event/1) | [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 62 | 2,998,917 | Salah (24) | 5.2 | 26.7% | £100.5 | 
+| 14 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonnyWeller.png]] [Its Always Sonny](https://fantasy.premierleague.com/entry/14977/event/1) | [Jonny Weller](https://fantasy.premierleague.com/entry/14977/history) | 62 | 2,998,917 | Salah (24) | 5.2 | 26.6% | £100.5 | 
 | 15 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JeremyConnell.png]] [Mighty Tigers](https://fantasy.premierleague.com/entry/1926251/event/1) | [Jeremy Connell](https://fantasy.premierleague.com/entry/1926251/history) | 62 | 2,998,917 | Salah (24) | 5.2 | 23.7% | £101.5 | 
 | 16 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenShaw.png]] [Shawberto Carlos](https://fantasy.premierleague.com/entry/682992/event/1) | [Ben Shaw](https://fantasy.premierleague.com/entry/682992/history) | 62 | 2,998,917 | Salah (24) | 5.2 | 23.2% | £100.0 | 
 | 17 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1) | [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 58 | 3,911,467 | Haaland (26) | 4.8 | 13.9% | £100.0 | 
@@ -54,5 +56,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 13.0% | £100.5 | 
 
 
-Accurate as of 2022-08-08 14:02:59, (GW1)
+Accurate as of 2022-08-08 14:33:43, (GW1)
 

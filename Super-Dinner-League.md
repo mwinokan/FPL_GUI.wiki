@@ -4,6 +4,8 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 **41** [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
 
+### 🪑 GW1 Chair (Least Minutes Played)
+**28.1%** [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🤓 GW1 Nerd (Most Template Team)
 **28.1%** [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -36,5 +38,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) | [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 41 | 6,874,161 | Kane (4) | 3.4 | 9.6% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:02:59, (GW1)
+Accurate as of 2022-08-08 14:33:43, (GW1)
 
