@@ -48,5 +48,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) | [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 41 | 6,874,161 | Kane (4) | 3.4 | 9.6% | £100.0 | 
 
 
-Accurate as of 2022-08-08 19:11:30, (GW1)
+Accurate as of 2022-08-08 19:15:06, (GW1)
 
