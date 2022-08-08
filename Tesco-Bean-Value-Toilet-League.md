@@ -34,16 +34,11 @@
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär | 15| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JacobClipsham.png]] [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history)| Newcastle: Home to Nott'm Forest.
-Schär: 90 Minutes, Goal, 3 Bonus, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Wolves.png]] Podence | 10| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoshWilkin.png]] [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1)| [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history)| Wolves: Away to Leeds.
-Podence: 90 Minutes, Goal, 3 Bonus |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall | 10| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryMoschetti.png]] [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1)| [Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history)| Leicester: Home to Brentford.
-Dewsbury-Hall: 72 Minutes, Goal, 3 Bonus |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Targett | 8| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HannahWagman.png]] [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1)| [Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history)| Newcastle: Home to Nott'm Forest.
-Targett: 90 Minutes, 2 Bonus, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| Newcastle: Home to Nott'm Forest.
-Joelinton: 90 Minutes, Assist, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Schär | 15| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JacobClipsham.png]] [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1)| [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history)| Newcastle: Home to Nott'm Forest. 90 Minutes, Goal, 3 Bonus, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Wolves.png]] Podence | 10| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoshWilkin.png]] [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1)| [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history)| Wolves: Away to Leeds. 90 Minutes, Goal, 3 Bonus |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall | 10| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryMoschetti.png]] [Declan Couscous](https://fantasy.premierleague.com/entry/1402223/event/1)| [Harry Moschetti](https://fantasy.premierleague.com/entry/1402223/history)| Leicester: Home to Brentford. 72 Minutes, Goal, 3 Bonus |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Targett | 8| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HannahWagman.png]] [Haalandaise Sauce](https://fantasy.premierleague.com/entry/5243963/event/1)| [Hannah Wagman](https://fantasy.premierleague.com/entry/5243963/history)| Newcastle: Home to Nott'm Forest. 90 Minutes, 2 Bonus, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| Newcastle: Home to Nott'm Forest. 90 Minutes, Assist, Clean Sheet |
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
@@ -115,5 +110,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.0% | 
 
 
-Accurate as of 2022-08-08 22:35:42, (GW1)
+Accurate as of 2022-08-08 22:44:02, (GW1)
 
