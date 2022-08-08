@@ -9,12 +9,12 @@
 **37** [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) [(Dominic Knight)](https://fantasy.premierleague.com/entry/4625148/history)
 
 ### 🪑 GW1 Chair (Least Minutes Played)
-**1306.0%** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
+**827'** [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) [(Ross Hurley)](https://fantasy.premierleague.com/entry/1900986/history)
 ### 🥊 GW1 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1) [(Emily Peach)](https://fantasy.premierleague.com/entry/1177926/history)
 
 ### 🤓 GW1 Nerd (Most Template Team)
-**28.5%** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
+**28.6%** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
 ### 🎓 GW1 Innovator (Least Template Team)
 **12.7%** [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [(Toby Haworth)](https://fantasy.premierleague.com/entry/1560950/history)
 ## League Template:
@@ -37,7 +37,7 @@
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | Team Value | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | :---: | 
-| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JackHodgkins.png]] [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) | [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 79 | 311,353 | Salah (24) | 6.6 | 28.5% | £101.0 | 
+| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JackHodgkins.png]] [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) | [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 79 | 311,353 | Salah (24) | 6.6 | 28.6% | £101.0 | 
 | 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ThawnHatzaw.png]] [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1) | [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history) | 79 | 311,353 | Salah (24) | 6.6 | 27.8% | £100.5 | 
 | 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EmilyPeach.png]] [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1) | [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history) | 79 | 311,353 | Salah (24) | 6.6 | 21.1% | £100.5 | 
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/GeorgeRoberts.png]] [On The Beach](https://fantasy.premierleague.com/entry/1066335/event/1) | [George Roberts](https://fantasy.premierleague.com/entry/1066335/history) | 78 | 386,786 | Salah (24) | 6.5 | 28.0% | £100.5 | 
@@ -61,5 +61,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:38:00, (GW1)
+Accurate as of 2022-08-08 14:40:58, (GW1)
 
