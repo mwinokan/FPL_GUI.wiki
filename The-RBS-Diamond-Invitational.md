@@ -14,6 +14,8 @@
 **9** [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 ### 🧑‍🔬 Scientist (Best Differential)
 **Zinchenko** [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
+### 🧠 Smooth Brain (Most Points on Bench)
+**3'** [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1) [(Thomas Allan)](https://fantasy.premierleague.com/entry/1153277/history)
 ### 🪑 Chair (Least Minutes Played)
 **975'** [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
 ### 🥊 ASBO (Most carded team)
@@ -55,5 +57,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.4% | £100.0 | 
 
 
-Accurate as of 2022-08-08 15:36:13, (GW1)
+Accurate as of 2022-08-08 16:27:53, (GW1)
 

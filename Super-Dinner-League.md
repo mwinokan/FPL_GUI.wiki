@@ -12,6 +12,8 @@
 **10** [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
 ### 🧑‍🔬 Scientist (Best Differential)
 **Schär** [Aldo FC](https://fantasy.premierleague.com/entry/5315889/event/1) [(Ashley Kelly)](https://fantasy.premierleague.com/entry/5315889/history)
+### 🧠 Smooth Brain (Most Points on Bench)
+**2'** [Diaz Nutz](https://fantasy.premierleague.com/entry/1822004/event/1) [(Nikhil Thapar)](https://fantasy.premierleague.com/entry/1822004/history)
 ### 🪑 Chair (Least Minutes Played)
 **1046'** [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) [(Sean Grabe)](https://fantasy.premierleague.com/entry/6563741/history)
 ### 🤓 Nerd (Most Template Team)
@@ -46,5 +48,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) | [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 41 | 6,874,161 | Kane (4) | 3.4 | 9.6% | £100.0 | 
 
 
-Accurate as of 2022-08-08 15:36:13, (GW1)
+Accurate as of 2022-08-08 16:27:53, (GW1)
 

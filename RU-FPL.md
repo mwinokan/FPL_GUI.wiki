@@ -13,6 +13,8 @@
 **11** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
 ### 🧑‍🔬 Scientist (Best Differential)
 **Zinchenko** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
+### 🧠 Smooth Brain (Most Points on Bench)
+**0'** [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) [(Ross Hurley)](https://fantasy.premierleague.com/entry/1900986/history)
 ### 🪑 Chair (Least Minutes Played)
 **827'** [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) [(Ross Hurley)](https://fantasy.premierleague.com/entry/1900986/history)
 ### 🥊 ASBO (Most carded team)
@@ -48,7 +50,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/GeorgeRoberts.png]] [On The Beach](https://fantasy.premierleague.com/entry/1066335/event/1) | [George Roberts](https://fantasy.premierleague.com/entry/1066335/history) | 78 | 386,786 | Salah (24) | 6.5 | 28.0% | £100.5 | 
 | 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephCortvriend.png]] [Garnacho cheese](https://fantasy.premierleague.com/entry/2265993/event/1) | [Joseph Cortvriend](https://fantasy.premierleague.com/entry/2265993/history) | 76 | 547,392 | Salah (24) | 6.3 | 27.1% | £100.0 | 
 | 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryMutton.png]] [I’ve lost McCarkey](https://fantasy.premierleague.com/entry/2705872/event/1) | [Harry Mutton](https://fantasy.premierleague.com/entry/2705872/history) | 76 | 547,392 | Salah (24) | 6.3 | 24.3% | £100.0 | 
-| 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RuthCawdron.png]] [Kengni score though?](https://fantasy.premierleague.com/entry/7441635/event/1) | [Ruth Cawdron](https://fantasy.premierleague.com/entry/7441635/history) | 74 | 742,189 | Salah (24) | 6.2 | 27.1% | £100.0 | 
+| 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RuthCawdron.png]] [Kengni score though?](https://fantasy.premierleague.com/entry/7441635/event/1) | [Ruth Cawdron](https://fantasy.premierleague.com/entry/7441635/history) | 74 | 742,189 | Salah (24) | 6.2 | 27.2% | £100.0 | 
 | 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/WilliamGolightly.png]] [AFC Richmond](https://fantasy.premierleague.com/entry/50823/event/1) | [William Golightly](https://fantasy.premierleague.com/entry/50823/history) | 72 | 1,071,637 | Salah (24) | 6.0 | 26.9% | £100.5 | 
 | 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NickHarman.png]] [Atlénico Haman](https://fantasy.premierleague.com/entry/5416184/event/1) | [Nick Harman](https://fantasy.premierleague.com/entry/5416184/history) | 68 | 1,725,838 | Salah (24) | 5.7 | 23.6% | £100.0 | 
 | 10 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenBlack.png]] [Set & Forget FC](https://fantasy.premierleague.com/entry/3547609/event/1) | [Ben Black](https://fantasy.premierleague.com/entry/3547609/history) | 68 | 1,725,838 | Salah (24) | 5.7 | 16.7% | £100.0 | 
@@ -66,5 +68,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
 
 
-Accurate as of 2022-08-08 15:36:13, (GW1)
+Accurate as of 2022-08-08 16:27:53, (GW1)
 

@@ -12,6 +12,8 @@
 **9** [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 ### 🧑‍🔬 Scientist (Best Differential)
 **Toney (C)** [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1) [(Grace Andrews)](https://fantasy.premierleague.com/entry/7808889/history)
+### 🧠 Smooth Brain (Most Points on Bench)
+**0'** [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) [(Ed Shardlow)](https://fantasy.premierleague.com/entry/25712/history)
 ### 🪑 Chair (Least Minutes Played)
 **669'** [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
 ### 🤓 Nerd (Most Template Team)
@@ -40,7 +42,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) | [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 83 | 140,874 | Salah (24) | 6.9 | 19.5% | £100.0 | 
 | 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) | [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 81 | 205,450 | Salah (24) | 6.8 | 27.0% | £100.0 | 
-| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdShardlow.png]] [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) | [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 77 **BB** | 465,691 | Salah (24) | 4.8 | 19.3% | £100.0 | 
+| 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdShardlow.png]] [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) | [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history) | 77 **BB** | 465,691 | Salah (24) | 4.8 | 19.4% | £100.0 | 
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) | [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 74 | 742,189 | Salah (24) | 6.2 | 28.2% | £100.0 | 
 | 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DannyBaker.png]] [Half Baked](https://fantasy.premierleague.com/entry/4093745/event/1) | [Danny Baker](https://fantasy.premierleague.com/entry/4093745/history) | 74 | 742,189 | Haaland (26) | 6.2 | 23.2% | £100.0 | 
 | 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/jamescushen.png]] [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) | [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 73 | 897,908 | Haaland (26) | 6.1 | 16.2% | £100.5 | 
@@ -61,8 +63,8 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 21 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenCarter.png]] [Lord of the Ings](https://fantasy.premierleague.com/entry/6653126/event/1) | [Ben Carter](https://fantasy.premierleague.com/entry/6653126/history) | 53 | 4,991,056 | Son (10) | 4.4 | 15.2% | £100.0 | 
 | 22 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TomNewitt.png]] [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) | [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 43 | 6,633,366 | Vardy (10) | 4.3 | 8.5% | £100.0 | 
 | 23 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JamesBall.png]] [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1) | [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 39 | 7,086,612 | Jesus (4) | 3.2 | 14.4% | £100.5 | 
-| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 13.0% | £100.5 | 
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 12.9% | £100.5 | 
 
 
-Accurate as of 2022-08-08 15:36:13, (GW1)
+Accurate as of 2022-08-08 16:27:53, (GW1)
 
