@@ -13,7 +13,7 @@
 ### 🧑‍🔬 Scientist (Best Differential)
 **Schär** [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) [(Jacob Clipsham)](https://fantasy.premierleague.com/entry/3677532/history)
 ### 🧠 Smooth Brain (Most Points on Bench)
-**24'** [Alisson Wonderland](https://fantasy.premierleague.com/entry/4999117/event/1) [(Will Harrington-Clark)](https://fantasy.premierleague.com/entry/4999117/history)
+**24** [Alisson Wonderland](https://fantasy.premierleague.com/entry/4999117/event/1) [(Will Harrington-Clark)](https://fantasy.premierleague.com/entry/4999117/history)
 ### 🪑 Chair (Least Minutes Played)
 **669'** [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
 ### 🥊 ASBO (Most carded team)
@@ -110,5 +110,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.1% | £100.0 | 
 
 
-Accurate as of 2022-08-08 16:29:20, (GW1)
+Accurate as of 2022-08-08 16:30:50, (GW1)
 
