@@ -65,8 +65,8 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 19 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AnthonyWilson.png]] [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1) | [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 22.8% | £100.0 | 
 | 20 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/PiersNicholas.png]] [Piers' XI](https://fantasy.premierleague.com/entry/1746161/event/1) | [Piers Nicholas](https://fantasy.premierleague.com/entry/1746161/history) | 57 | 4,137,259 | Salah (24) | 4.8 | 26.0% | £100.5 | 
 | 21 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) | [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history) | 44 | 6,504,001 | Jesus (6) **TC** | 3.4 | 16.2% | £100.0 | 
-| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.8% | £100.0 | 
 
 
-Accurate as of 2022-08-08 16:30:50, (GW1)
+Accurate as of 2022-08-08 17:05:00, (GW1)
 
