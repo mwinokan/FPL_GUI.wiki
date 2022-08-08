@@ -4,7 +4,7 @@
 ### 🐓 GW1 Cock (Worst GW Score)
 **21** [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) [(Chris Palmer)](https://fantasy.premierleague.com/entry/4911229/history)
 
-### ASBO (Most carded team)
+### 🥊 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
 
 ### 🤓 GW1 Nerd (Most Template Team)
@@ -96,5 +96,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.2% | £100.0 | 
 
 
-Accurate as of 2022-08-08 13:50:56, (GW1)
+Accurate as of 2022-08-08 14:02:59, (GW1)
 
