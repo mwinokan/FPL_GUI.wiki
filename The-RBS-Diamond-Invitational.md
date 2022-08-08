@@ -1,26 +1,28 @@
 # GW1 Awards
 ### 👑 King (Best GW Score)
-**81** [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
+**81** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 
 ### 🐓 Cock (Worst GW Score)
-**48** [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) [(Matthew Wiggins)](https://fantasy.premierleague.com/entry/2778113/history)
+**48** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) [(Matthew Wiggins)](https://fantasy.premierleague.com/entry/2778113/history)
 
 ### ⚽️ Massive Goal FC (Most Goals)
-**4** [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
+**4** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 
-**4** [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
+**4** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
 
 ### 🦴 Boner (Most Bonus Points)
-**9** [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
+**9'** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
+### 🧑‍🔬 Scientist (Best Differential)
+[[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko **12** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
 ### 🪑 Chair (Least Minutes Played)
-**975'** [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
+**975'** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
 ### 🥊 ASBO (Most carded team)
-🟨 🟨 🟨 🟨 [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
+🟨 🟨 🟨 🟨 [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
 
 ### 🤓 Nerd (Most Template Team)
-**28.0%** [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
+**28.0%** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
 ### 🎓 Innovator (Least Template Team)
-**20.0%** [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
+**20.0%** [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -33,10 +35,10 @@
 | Player | Points | Team | Manager |
 | --- | --- | --- | --- |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland | 13| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)|
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland | 13| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1)| [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history)|
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Dias | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)|
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history)|
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] De Bruyne | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history)|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | Team Value | 
@@ -53,5 +55,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.4% | £100.0 | 
 
 
-Accurate as of 2022-08-08 15:02:16, (GW1)
+Accurate as of 2022-08-08 15:26:19, (GW1)
 
