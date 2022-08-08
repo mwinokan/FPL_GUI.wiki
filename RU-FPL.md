@@ -35,11 +35,11 @@
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SamBenians.png]] [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history)| Arsenal: Away to Crystal Palace. Zinchenko: 82 Minutes, Assist, 3 Bonus, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney | 8| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EmilyPeach.png]] [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1)| [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history)| Brentford: Away to Leicester. Toney: 90 Minutes, Goal, 2 Bonus |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Vardy | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AnthonyWilson.png]] [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history)| Leicester: Home to Brentford. Vardy: 90 Minutes, Assist |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Maddison | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history)| Leicester: Home to Brentford. Maddison: 90 Minutes, Assist |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin | 18 (C) | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DavidSimpson.png]] [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history)| Liverpool: Away to Fulham. Darwin: 39 Minutes, Goal, Assist, 1 Bonus |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SamBenians.png]] [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1)| [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history)| **Arsenal**: Won away 0-2 to Crystal Palace. **Zinchenko**: 82 Minutes, Assist, 3 Bonus, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Brentford.png]] Toney | 8| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EmilyPeach.png]] [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1)| [Emily Peach](https://fantasy.premierleague.com/entry/1177926/history)| **Brentford**: Drew 2-2 to Leicester. **Toney**: 90 Minutes, Goal, 2 Bonus |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Vardy | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AnthonyWilson.png]] [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history)| **Leicester**: Drew 2-2 to Brentford. **Vardy**: 90 Minutes, Assist |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Maddison | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history)| **Leicester**: Drew 2-2 to Brentford. **Maddison**: 90 Minutes, Assist |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin | 18 (C) | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DavidSimpson.png]] [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history)| **Liverpool**: Drew 2-2 to Fulham. **Darwin**: 39 Minutes, Goal, Assist, 1 Bonus |
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
@@ -68,5 +68,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.8% | 
 
 
-Accurate as of 2022-08-08 22:51:14, (GW1)
+Accurate as of 2022-08-08 22:56:13, (GW1)
 

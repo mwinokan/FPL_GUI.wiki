@@ -36,11 +36,11 @@
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history)| Arsenal: Away to Crystal Palace. Zinchenko: 82 Minutes, Assist, 3 Bonus, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Dias | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| Man City: Away to West Ham. Dias: 90 Minutes, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| Newcastle: Home to Nott'm Forest. Joelinton: 90 Minutes, Assist, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history)| Man City: Away to West Ham. Walker: 90 Minutes, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] De Bruyne | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history)| Man City: Away to West Ham. De Bruyne: 87 Minutes, Assist, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history)| **Arsenal**: Won away 0-2 to Crystal Palace. **Zinchenko**: 82 Minutes, Assist, 3 Bonus, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Dias | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Man City**: Won away 0-2 to West Ham. **Dias**: 90 Minutes, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Newcastle**: Won at home 2-0 to Nott'm Forest. **Joelinton**: 90 Minutes, Assist, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history)| **Man City**: Won away 0-2 to West Ham. **Walker**: 90 Minutes, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] De Bruyne | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history)| **Man City**: Won away 0-2 to West Ham. **De Bruyne**: 87 Minutes, Assist, Clean Sheet |
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
@@ -57,5 +57,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.3% | 
 
 
-Accurate as of 2022-08-08 22:51:14, (GW1)
+Accurate as of 2022-08-08 22:56:13, (GW1)
 
