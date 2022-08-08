@@ -5,7 +5,7 @@
 **21** [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) [(Chris Palmer)](https://fantasy.premierleague.com/entry/4911229/history)
 
 ### 🪑 GW1 Chair (Least Minutes Played)
-**28.1%** [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
+**1308.0%** [Pegs11](https://fantasy.premierleague.com/entry/7682086/event/1) [(Liam Pegler)](https://fantasy.premierleague.com/entry/7682086/history)
 ### 🥊 GW1 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
 
@@ -100,5 +100,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.2% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:36:00, (GW1)
+Accurate as of 2022-08-08 14:38:00, (GW1)
 

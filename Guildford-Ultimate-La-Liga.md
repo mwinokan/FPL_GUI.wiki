@@ -5,7 +5,7 @@
 **33** [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) [(Brenton Mottershead)](https://fantasy.premierleague.com/entry/5315087/history)
 
 ### 🪑 GW1 Chair (Least Minutes Played)
-**29.1%** [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
+**1297.0%** [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) [(Ed Shardlow)](https://fantasy.premierleague.com/entry/25712/history)
 ### 🤓 GW1 Nerd (Most Template Team)
 **29.1%** [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
 ### 🎓 GW1 Innovator (Least Template Team)
@@ -56,5 +56,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 13.0% | £100.5 | 
 
 
-Accurate as of 2022-08-08 14:36:00, (GW1)
+Accurate as of 2022-08-08 14:38:00, (GW1)
 

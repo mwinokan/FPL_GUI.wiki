@@ -9,7 +9,7 @@
 **37** [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) [(Dominic Knight)](https://fantasy.premierleague.com/entry/4625148/history)
 
 ### 🪑 GW1 Chair (Least Minutes Played)
-**28.5%** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
+**1306.0%** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
 ### 🥊 GW1 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1) [(Emily Peach)](https://fantasy.premierleague.com/entry/1177926/history)
 
@@ -61,5 +61,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:36:00, (GW1)
+Accurate as of 2022-08-08 14:38:00, (GW1)
 
