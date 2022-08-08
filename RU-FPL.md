@@ -30,7 +30,7 @@
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Maddison | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history)|
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
-| # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | Team Value [^1] | 
+| # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | Team Value | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JackHodgkins.png]] [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) | [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 79 | 311,353 | Salah (24) | 6.6 | 28.6% | £100.1 | 
 | 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ThawnHatzaw.png]] [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1) | [Thawn Hatzaw](https://fantasy.premierleague.com/entry/6675515/history) | 79 | 311,353 | Salah (24) | 6.6 | 27.8% | £100.1 | 
@@ -55,8 +55,6 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 21 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) | [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history) | 44 | 6,504,001 | Jesus (6) **TC** | 3.4 | 16.2% | £100.0 | 
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £99.9 | 
 
-[^1]: Assuming no transfers have been made.
 
-
-Accurate as of 2022-08-08 13:13:07, (GW1)
+Accurate as of 2022-08-08 13:16:31, (GW1)
 
