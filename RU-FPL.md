@@ -1,25 +1,26 @@
-### 👑 GW1 Kings (Best GW Score)
+# GW1 Awards
+### 👑 Kings (Best GW Score)
 **79** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
 
 **79** [Haven’t Jota Clue](https://fantasy.premierleague.com/entry/6675515/event/1) [(Thawn Hatzaw)](https://fantasy.premierleague.com/entry/6675515/history)
 
 **79** [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1) [(Emily Peach)](https://fantasy.premierleague.com/entry/1177926/history)
 
-### 🐓 GW1 Cock (Worst GW Score)
+### 🐓 Cock (Worst GW Score)
 **37** [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) [(Dominic Knight)](https://fantasy.premierleague.com/entry/4625148/history)
 
-### ⚽️ GW1 Massive Goal FC (Most Goals)
+### ⚽️ Massive Goal FC (Most Goals)
 **4** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
-### 🦴 GW1 Boner (Most Bonus Points)
+### 🦴 Boner (Most Bonus Points)
 **11** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
-### 🪑 GW1 Chair (Least Minutes Played)
+### 🪑 Chair (Least Minutes Played)
 **827'** [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) [(Ross Hurley)](https://fantasy.premierleague.com/entry/1900986/history)
-### 🥊 GW1 ASBO (Most carded team)
+### 🥊 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Em's Gems](https://fantasy.premierleague.com/entry/1177926/event/1) [(Emily Peach)](https://fantasy.premierleague.com/entry/1177926/history)
 
-### 🤓 GW1 Nerd (Most Template Team)
+### 🤓 Nerd (Most Template Team)
 **28.6%** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
-### 🎓 GW1 Innovator (Least Template Team)
+### 🎓 Innovator (Least Template Team)
 **12.7%** [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [(Toby Haworth)](https://fantasy.premierleague.com/entry/1560950/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
@@ -65,5 +66,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:57:29, (GW1)
+Accurate as of 2022-08-08 14:59:46, (GW1)
 

@@ -1,21 +1,22 @@
-### 👑 GW1 King (Best GW Score)
+# GW1 Awards
+### 👑 King (Best GW Score)
 **105** [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) [(Lauren Sloan)](https://fantasy.premierleague.com/entry/4887593/history)
 
-### 🐓 GW1 Cock (Worst GW Score)
+### 🐓 Cock (Worst GW Score)
 **21** [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) [(Chris Palmer)](https://fantasy.premierleague.com/entry/4911229/history)
 
-### ⚽️ GW1 Massive Goal FC (Most Goals)
+### ⚽️ Massive Goal FC (Most Goals)
 **8** [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) [(Lauren Sloan)](https://fantasy.premierleague.com/entry/4887593/history)
-### 🦴 GW1 Boner (Most Bonus Points)
+### 🦴 Boner (Most Bonus Points)
 **15** [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) [(Lauren Sloan)](https://fantasy.premierleague.com/entry/4887593/history)
-### 🪑 GW1 Chair (Least Minutes Played)
+### 🪑 Chair (Least Minutes Played)
 **669'** [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
-### 🥊 GW1 ASBO (Most carded team)
+### 🥊 ASBO (Most carded team)
 🟨 🟨 🟨 🟨 [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
 
-### 🤓 GW1 Nerd (Most Template Team)
+### 🤓 Nerd (Most Template Team)
 **28.1%** [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) [(Iain L)](https://fantasy.premierleague.com/entry/208658/history)
-### 🎓 GW1 Innovator (Least Template Team)
+### 🎓 Innovator (Least Template Team)
 **7.0%** [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) [(Jacob Clipsham)](https://fantasy.premierleague.com/entry/3677532/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
@@ -104,5 +105,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.2% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:57:29, (GW1)
+Accurate as of 2022-08-08 14:59:46, (GW1)
 
