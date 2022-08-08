@@ -1,13 +1,13 @@
 ### 👑 GW1 King (Best GW Score)
-83 - [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) [(Ben Robins)](https://fantasy.premierleague.com/entry/6222079/history)
+**83** [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) [(Ben Robins)](https://fantasy.premierleague.com/entry/6222079/history)
 
 ### 🐓 GW1 Cock (Worst GW Score)
-33 - [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) [(Brenton Mottershead)](https://fantasy.premierleague.com/entry/5315087/history)
+**33** [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) [(Brenton Mottershead)](https://fantasy.premierleague.com/entry/5315087/history)
 
 ### 🤓 GW1 Nerd (Most Template Team)
-29.1 - [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
+**29.1%** [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
 ### 🎓 GW1 Innovator (Least Template Team)
-8.5 - [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
+**8.5%** [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -54,5 +54,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 13.0% | £100.5 | 
 
 
-Accurate as of 2022-08-08 13:48:16, (GW1)
+Accurate as of 2022-08-08 13:50:56, (GW1)
 
