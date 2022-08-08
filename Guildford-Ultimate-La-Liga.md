@@ -7,6 +7,7 @@
 
 ### ⚽️ Massive Goal FC (Most Goals)
 **5** [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) [(james cushen)](https://fantasy.premierleague.com/entry/1193508/history)
+
 ### 🦴 Boner (Most Bonus Points)
 **9** [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) [(Ed Lees)](https://fantasy.premierleague.com/entry/1731530/history)
 ### 🪑 Chair (Least Minutes Played)
@@ -61,5 +62,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 13.0% | £100.5 | 
 
 
-Accurate as of 2022-08-08 14:59:46, (GW1)
+Accurate as of 2022-08-08 15:02:16, (GW1)
 

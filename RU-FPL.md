@@ -9,8 +9,6 @@
 ### 🐓 Cock (Worst GW Score)
 **37** [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) [(Dominic Knight)](https://fantasy.premierleague.com/entry/4625148/history)
 
-### ⚽️ Massive Goal FC (Most Goals)
-**4** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
 ### 🦴 Boner (Most Bonus Points)
 **11** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
 ### 🪑 Chair (Least Minutes Played)
@@ -66,5 +64,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
 
 
-Accurate as of 2022-08-08 14:59:46, (GW1)
+Accurate as of 2022-08-08 15:02:16, (GW1)
 
