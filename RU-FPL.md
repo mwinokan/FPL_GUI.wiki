@@ -14,7 +14,7 @@
 ### 🧑‍🔬 Scientist (Best Differential)
 **Zinchenko** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
 ### 🧠 Smooth Brain (Most Points on Bench)
-**0'** [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) [(Ross Hurley)](https://fantasy.premierleague.com/entry/1900986/history)
+**24'** [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) [(Sam Benians)](https://fantasy.premierleague.com/entry/4674530/history)
 ### 🪑 Chair (Least Minutes Played)
 **827'** [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1) [(Ross Hurley)](https://fantasy.premierleague.com/entry/1900986/history)
 ### 🥊 ASBO (Most carded team)
@@ -68,5 +68,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.9% | £100.0 | 
 
 
-Accurate as of 2022-08-08 16:27:53, (GW1)
+Accurate as of 2022-08-08 16:29:20, (GW1)
 

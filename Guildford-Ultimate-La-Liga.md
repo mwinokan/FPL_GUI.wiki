@@ -13,7 +13,7 @@
 ### 🧑‍🔬 Scientist (Best Differential)
 **Toney (C)** [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1) [(Grace Andrews)](https://fantasy.premierleague.com/entry/7808889/history)
 ### 🧠 Smooth Brain (Most Points on Bench)
-**0'** [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1) [(Ed Shardlow)](https://fantasy.premierleague.com/entry/25712/history)
+**19'** [Fidler utd](https://fantasy.premierleague.com/entry/2516368/event/1) [(Jack Fidler)](https://fantasy.premierleague.com/entry/2516368/history)
 ### 🪑 Chair (Least Minutes Played)
 **669'** [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
 ### 🤓 Nerd (Most Template Team)
@@ -66,5 +66,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 12.9% | £100.5 | 
 
 
-Accurate as of 2022-08-08 16:27:53, (GW1)
+Accurate as of 2022-08-08 16:29:20, (GW1)
 
