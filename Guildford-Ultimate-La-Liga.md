@@ -59,12 +59,12 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 17 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1) | [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 58 | 3,911,467 | Haaland (26) | 4.8 | 13.9% | 
 | 18 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1) | [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 57 | 4,137,259 | Salah (24) | 4.8 | 25.0% | 
 | 19 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JackFidler.png]] [Fidler utd](https://fantasy.premierleague.com/entry/2516368/event/1) | [Jack Fidler](https://fantasy.premierleague.com/entry/2516368/history) | 56 | 4,367,857 | Son (10) | 4.7 | 17.1% | 
-| 20 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/GraceAndrews.png]] [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1) | [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history) | 53 | 4,991,056 | Toney (16) | 4.4 | 18.8% | 
-| 21 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenCarter.png]] [Lord of the Ings](https://fantasy.premierleague.com/entry/6653126/event/1) | [Ben Carter](https://fantasy.premierleague.com/entry/6653126/history) | 53 | 4,991,056 | Son (10) | 4.4 | 15.2% | 
+| 20 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/GraceAndrews.png]] [Dec's Dreamboats](https://fantasy.premierleague.com/entry/7808889/event/1) | [Grace Andrews](https://fantasy.premierleague.com/entry/7808889/history) | 53 | 4,991,056 | Toney (16) | 4.4 | 18.7% | 
+| 21 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenCarter.png]] [Lord of the Ings](https://fantasy.premierleague.com/entry/6653126/event/1) | [Ben Carter](https://fantasy.premierleague.com/entry/6653126/history) | 53 | 4,991,056 | Son (10) | 4.4 | 15.1% | 
 | 22 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TomNewitt.png]] [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) | [Tom Newitt](https://fantasy.premierleague.com/entry/7063591/history) | 43 | 6,633,366 | Vardy (10) | 4.3 | 8.5% | 
 | 23 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JamesBall.png]] [Victor Moses Lawn](https://fantasy.premierleague.com/entry/4051988/event/1) | [James Ball](https://fantasy.premierleague.com/entry/4051988/history) | 39 | 7,086,612 | Jesus (4) | 3.2 | 14.3% | 
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 12.8% | 
 
 
-Accurate as of 2022-08-09 10:06:15, (GW1)
+Accurate as of 2022-08-09 10:45:27, (GW1)
 

@@ -23,7 +23,7 @@
 ### 🤓 Nerd (Most Template Team)
 **28.6%** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
 ### 🎓 Innovator (Least Template Team)
-**12.7%** [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [(Toby Haworth)](https://fantasy.premierleague.com/entry/1560950/history)
+**12.8%** [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [(Toby Haworth)](https://fantasy.premierleague.com/entry/1560950/history)
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NickHarman.png]] [Atlénico Haman](https://fantasy.premierleague.com/entry/5416184/event/1) | [Nick Harman](https://fantasy.premierleague.com/entry/5416184/history) | 68 | 1,725,838 | Salah (24) | 5.7 | 23.5% | 
 | 10 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenBlack.png]] [Set & Forget FC](https://fantasy.premierleague.com/entry/3547609/event/1) | [Ben Black](https://fantasy.premierleague.com/entry/3547609/history) | 68 | 1,725,838 | Salah (24) | 5.7 | 16.7% | 
 | 11 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DavidSimpson.png]] [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1) | [David Simpson](https://fantasy.premierleague.com/entry/899258/history) | 68 | 1,725,838 | Darwin (18) | 5.7 | 21.6% | 
-| 12 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TobyHaworth.png]] [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) | [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history) | 67 | 1,941,175 | Haaland (26) | 6.1 | 12.7% | 
+| 12 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TobyHaworth.png]] [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) | [Toby Haworth](https://fantasy.premierleague.com/entry/1560950/history) | 67 | 1,941,175 | Haaland (26) | 6.1 | 12.8% | 
 | 13 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JohnSimpson.png]] [It's coming Holmes](https://fantasy.premierleague.com/entry/3366325/event/1) | [John Simpson](https://fantasy.premierleague.com/entry/3366325/history) | 65 | 2,349,412 | Haaland (26) | 5.4 | 22.4% | 
 | 14 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JordanHookins.png]] [*Insert Name Here*](https://fantasy.premierleague.com/entry/1542579/event/1) | [Jordan Hookins](https://fantasy.premierleague.com/entry/1542579/history) | 63 | 2,753,181 | Salah (24) | 5.2 | 23.8% | 
 | 15 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TimRoberts.png]] [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1) | [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 63 | 2,753,181 | Salah (24) | 5.2 | 21.0% | 
@@ -68,5 +68,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.7% | 
 
 
-Accurate as of 2022-08-09 10:06:15, (GW1)
+Accurate as of 2022-08-09 10:45:27, (GW1)
 
