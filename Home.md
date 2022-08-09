@@ -9,8 +9,8 @@
 
 
 ## League Summaries
-* [The RBS Diamond Invitational](The-RBS-Diamond-Invitational)
-* [Tesco Bean Value Toilet League](Tesco-Bean-Value-Toilet-League)
-* [Guildford Ultimate La Liga](Guildford-Ultimate-La-Liga)
-* [RU FPL](RU-FPL)
-* [Super Dinner League](Super-Dinner-League)
+* [The RBS Diamond Invitational](https://mwinokan.github.io/FPL_GUI/html/The-RBS-Diamond-Invitational.html)
+* [Tesco Bean Value Toilet League](https://mwinokan.github.io/FPL_GUI/html/Tesco-Bean-Value-Toilet-League.html)
+* [Guildford Ultimate La Liga](https://mwinokan.github.io/FPL_GUI/html/Guildford-Ultimate-La-Liga.html)
+* [RU FPL](https://mwinokan.github.io/FPL_GUI/html/RU-FPL.html)
+* [Super Dinner League](https://mwinokan.github.io/FPL_GUI/html/Super-Dinner-League.html)
