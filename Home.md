@@ -1,4 +1,7 @@
 # Max's FPL GUI
+
+<body bgcolor=#ff0000> RED
+
 ## Price Changes
 | Risers | Fallers |
 | --- | --- |
