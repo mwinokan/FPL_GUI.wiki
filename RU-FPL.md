@@ -68,5 +68,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.7% | 
 
 
-Accurate as of 2022-08-09 16:46:27, (GW1)
+Accurate as of 2022-08-09 16:49:33, (GW1)
 
