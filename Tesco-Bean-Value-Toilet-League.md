@@ -43,7 +43,7 @@
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
-| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/LaurenSloan.png]] [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) | [Lauren Sloan](https://fantasy.premierleague.com/entry/4887593/history) | 105 | 264 | Salah (24) | 8.8 | 18.9% | 
+| 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/LaurenSloan.png]] [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) | [Lauren Sloan](https://fantasy.premierleague.com/entry/4887593/history) | 105 | 264 | Salah (24) | 8.8 | 19.0% | 
 | 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JacobSlater.png]] [Space Stallions](https://fantasy.premierleague.com/entry/6479093/event/1) | [Jacob Slater](https://fantasy.premierleague.com/entry/6479093/history) | 94 | 8,632 | Salah (24) | 7.8 | 16.6% | 
 | 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AldoVentresca.png]] [Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1) | [Aldo Ventresca](https://fantasy.premierleague.com/entry/5250876/history) | 90 **BB** | 25,685 | Salah (24) | 5.6 | 19.0% | 
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) | [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 81 | 205,450 | Salah (24) | 6.8 | 27.0% | 
@@ -76,7 +76,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 31 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/KieranSabine.png]] [Another easy W](https://fantasy.premierleague.com/entry/1629225/event/1) | [Kieran Sabine](https://fantasy.premierleague.com/entry/1629225/history) | 60 | 3,482,942 | Kane (4) | 5.0 | 23.1% | 
 | 32 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) | [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 23.9% | 
 | 33 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SamWatkins.png]] [FC Lokomotiv Margate](https://fantasy.premierleague.com/entry/4376362/event/1) | [Sam Watkins](https://fantasy.premierleague.com/entry/4376362/history) | 58 | 3,911,467 | Salah (24) | 4.8 | 17.2% | 
-| 34 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1) | [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 58 | 3,911,467 | Haaland (26) | 4.8 | 13.9% | 
+| 34 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryButtery.png]] [Crouch potato](https://fantasy.premierleague.com/entry/5764913/event/1) | [Harry Buttery](https://fantasy.premierleague.com/entry/5764913/history) | 58 | 3,911,467 | Haaland (26) | 4.8 | 14.0% | 
 | 35 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenPelling.png]] [ABCDE FC](https://fantasy.premierleague.com/entry/71985/event/1) | [Ben Pelling](https://fantasy.premierleague.com/entry/71985/history) | 57 | 4,137,259 | Salah (24) | 4.8 | 22.8% | 
 | 36 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/PatrickFitzgerald.png]] [Too Much Malacia](https://fantasy.premierleague.com/entry/1242439/event/1) | [Patrick Fitzgerald](https://fantasy.premierleague.com/entry/1242439/history) | 57 | 4,137,259 | Salah (24) | 4.8 | 25.8% | 
 | 37 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JonahVarney.png]] [The Havertzing](https://fantasy.premierleague.com/entry/587733/event/1) | [Jonah Varney](https://fantasy.premierleague.com/entry/587733/history) | 57 | 4,137,259 | Salah (24) | 4.8 | 25.0% | 
@@ -91,7 +91,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 46 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JacobClipsham.png]] [Caravan Lickers](https://fantasy.premierleague.com/entry/3677532/event/1) | [Jacob Clipsham](https://fantasy.premierleague.com/entry/3677532/history) | 55 | 4,586,309 | Havertz (4) | 4.6 | 7.0% | 
 | 47 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ReeceSmith.png]] [Quiequam & Carry On](https://fantasy.premierleague.com/entry/4542423/event/1) | [Reece Smith](https://fantasy.premierleague.com/entry/4542423/history) | 55 | 4,586,309 | Jesus (4) | 4.6 | 17.3% | 
 | 48 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenjaminWilliams.png]] [ExpectedGangstas xGs](https://fantasy.premierleague.com/entry/2482429/event/1) | [Benjamin Williams](https://fantasy.premierleague.com/entry/2482429/history) | 53 | 4,991,056 | Haaland (26) | 4.4 | 18.3% | 
-| 49 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/CédricVallée.png]] [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1) | [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history) | 52 | 5,184,209 | De Bruyne (12) | 4.3 | 14.4% | 
+| 49 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/CédricVallée.png]] [SpiderFC](https://fantasy.premierleague.com/entry/7672908/event/1) | [Cédric Vallée](https://fantasy.premierleague.com/entry/7672908/history) | 52 | 5,184,209 | De Bruyne (12) | 4.3 | 14.5% | 
 | 50 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AdamJekiel.png]] [Nowy Kleparz FC](https://fantasy.premierleague.com/entry/5292120/event/1) | [Adam Jekiel](https://fantasy.premierleague.com/entry/5292120/history) | 51 | 5,378,186 | Jesus (4) | 4.2 | 16.8% | 
 | 51 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RyanMugnier.png]] [Ur mum? 11/10, peng!](https://fantasy.premierleague.com/entry/1391450/event/1) | [Ryan Mugnier](https://fantasy.premierleague.com/entry/1391450/history) | 49 | 5,737,878 | Son (10) | 4.1 | 21.4% | 
 | 52 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC*](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.3% | 
@@ -110,5 +110,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.0% | 
 
 
-Accurate as of 2022-08-09 11:16:39, (GW1)
+Accurate as of 2022-08-09 11:48:07, (GW1)
 
