@@ -60,7 +60,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 14 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JordanHookins.png]] [*Insert Name Here*](https://fantasy.premierleague.com/entry/1542579/event/1) | [Jordan Hookins](https://fantasy.premierleague.com/entry/1542579/history) | 63 | 2,753,181 | Salah (24) | 5.2 | 23.8% | 
 | 15 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TimRoberts.png]] [Toe Punt United](https://fantasy.premierleague.com/entry/1164337/event/1) | [Tim Roberts](https://fantasy.premierleague.com/entry/1164337/history) | 63 | 2,753,181 | Salah (24) | 5.2 | 21.0% | 
 | 16 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/NeaveAhmadi.png]] [Darwinners](https://fantasy.premierleague.com/entry/7379384/event/1) | [Neave Ahmadi](https://fantasy.premierleague.com/entry/7379384/history) | 61 | 3,248,595 | Salah (24) | 5.1 | 22.5% | 
-| 17 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/PhilipSurplice.png]] [Klipperty Klopperty](https://fantasy.premierleague.com/entry/6488445/event/1) | [Philip Surplice](https://fantasy.premierleague.com/entry/6488445/history) | 60 | 3,482,942 | Salah (24) | 5.0 | 25.0% | 
+| 17 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/PhilipSurplice.png]] [Klipperty Klopperty](https://fantasy.premierleague.com/entry/6488445/event/1) | [Philip Surplice](https://fantasy.premierleague.com/entry/6488445/history) | 60 | 3,482,942 | Salah (24) | 5.0 | 24.9% | 
 | 18 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SamBenians.png]] [it'll do](https://fantasy.premierleague.com/entry/4674530/event/1) | [Sam Benians](https://fantasy.premierleague.com/entry/4674530/history) | 60 | 3,482,942 | Son (10) | 5.0 | 19.5% | 
 | 19 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AnthonyWilson.png]] [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1) | [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 22.7% | 
 | 20 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/PiersNicholas.png]] [Piers' XI](https://fantasy.premierleague.com/entry/1746161/event/1) | [Piers Nicholas](https://fantasy.premierleague.com/entry/1746161/history) | 57 | 4,137,259 | Salah (24) | 4.8 | 25.9% | 
@@ -68,5 +68,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.7% | 
 
 
-Accurate as of 2022-08-09 16:34:28, (GW1)
+Accurate as of 2022-08-09 16:46:27, (GW1)
 

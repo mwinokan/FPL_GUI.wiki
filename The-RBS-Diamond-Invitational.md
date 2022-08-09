@@ -54,8 +54,8 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png]] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) | [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 60 | 3,482,942 | Son (10) | 5.0 | 22.1% | 
 | 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) | [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 23.9% | 
 | 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HoratioTurner.png]] [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1) | [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 55 | 4,586,309 | Salah (24) | 4.6 | 26.1% | 
-| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.3% | 
+| 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.2% | 
 
 
-Accurate as of 2022-08-09 16:34:28, (GW1)
+Accurate as of 2022-08-09 16:46:27, (GW1)
 
