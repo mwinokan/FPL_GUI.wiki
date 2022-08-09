@@ -1,4 +1,5 @@
 # Max's FPL GUI
+
 ## Price Changes
 | Risers | Fallers |
 | --- | --- |
