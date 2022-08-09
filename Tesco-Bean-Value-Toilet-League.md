@@ -98,7 +98,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 53 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HelenBamford.png]] [Hell’s Angels](https://fantasy.premierleague.com/entry/2186211/event/1) | [Helen Bamford](https://fantasy.premierleague.com/entry/2186211/history) | 47 | 6,061,046 | Salah (24) | 3.9 | 19.8% | 
 | 54 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DanielJarred.png]] [dan](https://fantasy.premierleague.com/entry/3423278/event/1) | [Daniel Jarred](https://fantasy.premierleague.com/entry/3423278/history) | 47 | 6,061,046 | Luis Díaz (4) | 3.9 | 15.2% | 
 | 55 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HarryWilkinson.png]] [The Gyaldem Did](https://fantasy.premierleague.com/entry/7801620/event/1) | [Harry Wilkinson](https://fantasy.premierleague.com/entry/7801620/history) | 45 | 6,365,756 | Darwin (18) | 3.8 | 9.1% | 
-| 56 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TaylorCousins.png]] [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1) | [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 45 | 6,365,756 | Haaland (26) | 3.8 | 15.2% | 
+| 56 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TaylorCousins.png]] [Hakuna Juan Mata](https://fantasy.premierleague.com/entry/613936/event/1) | [Taylor Cousins](https://fantasy.premierleague.com/entry/613936/history) | 45 | 6,365,756 | Haaland (26) | 3.8 | 15.1% | 
 | 57 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MattPollard.png]] [A.Ramsdale Winton FC](https://fantasy.premierleague.com/entry/6189476/event/1) | [Matt Pollard](https://fantasy.premierleague.com/entry/6189476/history) | 44 | 6,504,001 | Kane (6) **TC** | 3.4 | 23.5% | 
 | 58 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/LiamSpurgeon.png]] [I gave ur mum Matip](https://fantasy.premierleague.com/entry/4951064/event/1) | [Liam Spurgeon](https://fantasy.premierleague.com/entry/4951064/history) | 43 | 6,633,366 | Matip (2) | 3.6 | 16.6% | 
 | 59 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JamieGibbons.png]] [Malt Shovel](https://fantasy.premierleague.com/entry/4620326/event/1) | [Jamie Gibbons](https://fantasy.premierleague.com/entry/4620326/history) | 43 | 6,633,366 | Son (10) | 3.6 | 20.0% | 
@@ -110,5 +110,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 12.0% | 
 
 
-Accurate as of 2022-08-09 11:48:07, (GW1)
+Accurate as of 2022-08-09 12:19:21, (GW1)
 
