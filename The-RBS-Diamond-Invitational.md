@@ -22,7 +22,7 @@
 🟨 🟨 🟨 🟨 [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) [(Tanya Fozzard)](https://fantasy.premierleague.com/entry/1636178/history)
 
 ### 🤓 Nerd (Most Template Team)
-**28.0%** [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
+**27.9%** [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
 ### 🎓 Innovator (Least Template Team)
 **20.0%** [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
 ## League Template:
@@ -36,26 +36,26 @@
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history)| **Arsenal**: Won away 0-2 to Crystal Palace. **Zinchenko**: 82 Minutes, Assist, 3 Bonus, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Dias | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Man City**: Won away 0-2 to West Ham. **Dias**: 90 Minutes, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Newcastle**: Won at home 2-0 to Nott'm Forest. **Joelinton**: 90 Minutes, Assist, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history)| **Man City**: Won away 0-2 to West Ham. **Walker**: 90 Minutes, Clean Sheet |
-| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] De Bruyne | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history)| **Man City**: Won away 0-2 to West Ham. **De Bruyne**: 87 Minutes, Assist, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Zinchenko | 12| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1)| [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history)| **Arsenal**: Won 0-2 away to Crystal Palace. **Zinchenko**: 82 Minutes, Assist, 3 Bonus, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Dias | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Man City**: Won 0-2 away to West Ham. **Dias**: 90 Minutes, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Newcastle**: Won 2-0 at home to Nott'm Forest. **Joelinton**: 90 Minutes, Assist, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history)| **Man City**: Won 0-2 away to West Ham. **Walker**: 90 Minutes, Clean Sheet |
+| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] De Bruyne | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history)| **Man City**: Won 0-2 away to West Ham. **De Bruyne**: 87 Minutes, Assist, Clean Sheet |
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) | [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 81 | 205,450 | Salah (24) | 6.8 | 27.0% | 
-| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ThomasAllan.png]] [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1) | [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 69 | 1,531,075 | Salah (24) | 5.8 | 26.6% | 
+| 2 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ThomasAllan.png]] [Jonjo on the Bongos](https://fantasy.premierleague.com/entry/1153277/event/1) | [Thomas Allan](https://fantasy.premierleague.com/entry/1153277/history) | 69 | 1,531,075 | Salah (24) | 5.8 | 26.5% | 
 | 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1) | [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history) | 68 | 1,725,838 | Salah (24) | 5.7 | 23.7% | 
-| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) | [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history) | 66 | 2,149,169 | Salah (24) | 5.5 | 28.0% | 
+| 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RobSutton.png]] [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) | [Rob Sutton](https://fantasy.premierleague.com/entry/3106633/history) | 66 | 2,149,169 | Salah (24) | 5.5 | 27.9% | 
 | 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JosephConlon.png]] [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) | [Joseph Conlon](https://fantasy.premierleague.com/entry/5279233/history) | 66 | 2,149,169 | Salah (24) | 5.5 | 20.0% | 
 | 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MaxWinokan.png]] [Loyd's Gross Men](https://fantasy.premierleague.com/entry/780664/event/1) | [Max Winokan](https://fantasy.premierleague.com/entry/780664/history) | 64 | 2,543,361 | Salah (24) | 5.3 | 24.7% | 
 | 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/TanyaFozzard.png]] [Mikel ArTanya](https://fantasy.premierleague.com/entry/1636178/event/1) | [Tanya Fozzard](https://fantasy.premierleague.com/entry/1636178/history) | 60 | 3,482,942 | Son (10) | 5.0 | 22.2% | 
 | 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoePashley.png]] [Massive Goal FC](https://fantasy.premierleague.com/entry/1737071/event/1) | [Joe Pashley](https://fantasy.premierleague.com/entry/1737071/history) | 59 | 3,699,292 | Salah (24) | 4.9 | 23.9% | 
-| 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HoratioTurner.png]] [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1) | [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 55 | 4,586,309 | Salah (24) | 4.6 | 26.2% | 
+| 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/HoratioTurner.png]] [360 No Pope](https://fantasy.premierleague.com/entry/123660/event/1) | [Horatio Turner](https://fantasy.premierleague.com/entry/123660/history) | 55 | 4,586,309 | Salah (24) | 4.6 | 26.1% | 
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.3% | 
 
 
-Accurate as of 2022-08-08 22:56:13, (GW1)
+Accurate as of 2022-08-09 09:11:21, (GW1)
 
