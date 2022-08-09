@@ -45,6 +45,7 @@
 
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
+
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JackHodgkins.png]] [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) | [Jack Hodgkins](https://fantasy.premierleague.com/entry/1055641/history) | 79 | 311,353 | Salah (24) | 6.6 | 28.6% | 
@@ -71,5 +72,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.7% | 
 
 
-Accurate as of 2022-08-09 16:53:33, (GW1)
+Accurate as of 2022-08-09 16:59:37, (GW1)
 

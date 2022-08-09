@@ -41,6 +41,7 @@
 
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
+
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1) | [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history) | 83 | 140,874 | Salah (24) | 6.9 | 19.6% | 
@@ -69,5 +70,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 12.7% | 
 
 
-Accurate as of 2022-08-09 16:53:33, (GW1)
+Accurate as of 2022-08-09 16:59:37, (GW1)
 

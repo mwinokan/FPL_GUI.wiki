@@ -44,6 +44,7 @@
 
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
+
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/LaurenSloan.png]] [Game of Throw-ins](https://fantasy.premierleague.com/entry/4887593/event/1) | [Lauren Sloan](https://fantasy.premierleague.com/entry/4887593/history) | 105 | 264 | Salah (24) | 8.8 | 19.0% | 
@@ -113,5 +114,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 11.9% | 
 
 
-Accurate as of 2022-08-09 16:53:33, (GW1)
+Accurate as of 2022-08-09 16:59:37, (GW1)
 

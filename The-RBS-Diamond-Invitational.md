@@ -46,6 +46,7 @@
 
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
+
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) | [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 81 | 205,450 | Salah (24) | 6.8 | 27.0% | 
@@ -60,5 +61,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.2% | 
 
 
-Accurate as of 2022-08-09 16:53:33, (GW1)
+Accurate as of 2022-08-09 16:59:37, (GW1)
 

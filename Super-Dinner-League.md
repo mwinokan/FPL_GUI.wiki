@@ -41,6 +41,7 @@
 
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
+
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
 | :---: | --- | --- | :---: | ---: | :---: | :---: | :---: | 
 | 1 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) | [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 74 | 742,189 | Salah (24) | 6.2 | 28.2% | 
@@ -51,5 +52,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/SeanGrabe.png]] [Kouliballing](https://fantasy.premierleague.com/entry/6563741/event/1) | [Sean Grabe](https://fantasy.premierleague.com/entry/6563741/history) | 41 | 6,874,161 | Kane (4) | 3.4 | 9.6% | 
 
 
-Accurate as of 2022-08-09 16:53:33, (GW1)
+Accurate as of 2022-08-09 16:59:37, (GW1)
 
