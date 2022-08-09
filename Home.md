@@ -1,5 +1,3 @@
-# Max's FPL GUI
-
 ## Price Changes
 | Risers | Fallers |
 | --- | --- |
@@ -8,6 +6,8 @@
 | Zinchenko +0.1 = 5.1 |Werner -0.1 = 7.9 |
 | Mitrović +0.1 = 6.6 | | 
 | Kulusevski +0.1 = 8.1 | | 
+
+
 ## League Summaries
 * [The RBS Diamond Invitational](The-RBS-Diamond-Invitational)
 * [Tesco Bean Value Toilet League](Tesco-Bean-Value-Toilet-League)
