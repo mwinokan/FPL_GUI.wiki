@@ -66,5 +66,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 12.7% | 
 
 
-Accurate as of 2022-08-09 14:55:47, (GW1)
+Accurate as of 2022-08-09 15:27:18, (GW1)
 

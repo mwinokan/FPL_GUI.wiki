@@ -48,7 +48,7 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 3 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AldoVentresca.png]] [Gelhardt's Gonads](https://fantasy.premierleague.com/entry/5250876/event/1) | [Aldo Ventresca](https://fantasy.premierleague.com/entry/5250876/history) | 90 **BB** | 25,685 | Salah (24) | 5.6 | 19.0% | 
 | 4 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1) | [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history) | 81 | 205,450 | Salah (24) | 6.8 | 27.0% | 
 | 5 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdwardCapper.png]] [Cheese fc](https://fantasy.premierleague.com/entry/748795/event/1) | [Edward Capper](https://fantasy.premierleague.com/entry/748795/history) | 80 | 250,499 | Salah (24) | 6.7 | 13.5% | 
-| 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoshWilkin.png]] [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1) | [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history) | 74 | 742,189 | Salah (24) | 6.2 | 23.3% | 
+| 6 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/JoshWilkin.png]] [Fred again…](https://fantasy.premierleague.com/entry/312416/event/1) | [Josh Wilkin](https://fantasy.premierleague.com/entry/312416/history) | 74 | 742,189 | Salah (24) | 6.2 | 23.4% | 
 | 7 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/IainL.png]] [fabiain](https://fantasy.premierleague.com/entry/208658/event/1) | [Iain L](https://fantasy.premierleague.com/entry/208658/history) | 74 | 742,189 | Salah (24) | 6.2 | 28.1% | 
 | 8 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/jamescushen.png]] [Haven't Jota clue](https://fantasy.premierleague.com/entry/1193508/event/1) | [james cushen](https://fantasy.premierleague.com/entry/1193508/history) | 73 | 897,908 | Haaland (26) | 6.1 | 16.3% | 
 | 9 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/OwenWilmot.png]] [Baedegaard](https://fantasy.premierleague.com/entry/105722/event/1) | [Owen Wilmot](https://fantasy.premierleague.com/entry/105722/history) | 71 | 1,227,564 | Salah (24) | 5.9 | 24.9% | 
@@ -110,5 +110,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/ChrisPalmer.png]] [Quadball Manager](https://fantasy.premierleague.com/entry/4911229/event/1) | [Chris Palmer](https://fantasy.premierleague.com/entry/4911229/history) | 21 | 7,790,447 | Kane (4) | 1.8 | 11.9% | 
 
 
-Accurate as of 2022-08-09 14:55:47, (GW1)
+Accurate as of 2022-08-09 15:27:18, (GW1)
 
