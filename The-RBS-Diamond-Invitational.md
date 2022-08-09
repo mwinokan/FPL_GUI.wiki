@@ -25,6 +25,7 @@
 **27.9%** [Take the Plange](https://fantasy.premierleague.com/entry/3106633/event/1) [(Rob Sutton)](https://fantasy.premierleague.com/entry/3106633/history)
 ### 🎓 Innovator (Least Template Team)
 **20.0%** [Halewood Juniors](https://fantasy.premierleague.com/entry/5279233/event/1) [(Joseph Conlon)](https://fantasy.premierleague.com/entry/5279233/history)
+
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -33,6 +34,7 @@
 | Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] James (100.0%) **7**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Alexander-Arnold (80.0%) **1**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Cancelo (80.0%) **7**|
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (90.0%) **12**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (50.0%) **8**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Aston Villa.png]] Bailey (40.0%) **2**|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (100.0%) **2**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (40.0%) **2**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin (30.0%) **9**|
+
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
@@ -41,6 +43,7 @@
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Joelinton | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdLees.png]] [Roca Paper Scissors](https://fantasy.premierleague.com/entry/1731530/event/1)| [Ed Lees](https://fantasy.premierleague.com/entry/1731530/history)| **Newcastle**: Won 2-0 at home to Nott'm Forest. **Joelinton**: 90 Minutes, Assist, Clean Sheet |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Walker | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EthanBarker.png]] [Benanarahma](https://fantasy.premierleague.com/entry/1105564/event/1)| [Ethan Barker](https://fantasy.premierleague.com/entry/1105564/history)| **Man City**: Won 0-2 away to West Ham. **Walker**: 90 Minutes, Clean Sheet |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] De Bruyne | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1)| [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history)| **Man City**: Won 0-2 away to West Ham. **De Bruyne**: 87 Minutes, Assist, Clean Sheet |
+
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
@@ -57,5 +60,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/MatthewWiggins.png]] [Makin Emile Of It FC](https://fantasy.premierleague.com/entry/2778113/event/1) | [Matthew Wiggins](https://fantasy.premierleague.com/entry/2778113/history) | 48 | 5,901,993 | Jesus (4) | 4.0 | 22.2% | 
 
 
-Accurate as of 2022-08-09 16:49:33, (GW1)
+Accurate as of 2022-08-09 16:53:33, (GW1)
 

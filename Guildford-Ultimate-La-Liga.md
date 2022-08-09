@@ -20,6 +20,7 @@
 **29.1%** [Finding Neto](https://fantasy.premierleague.com/entry/801361/event/1) [(Jon Heasman)](https://fantasy.premierleague.com/entry/801361/history)
 ### 🎓 Innovator (Least Template Team)
 **8.5%** [Tom's team](https://fantasy.premierleague.com/entry/7063591/event/1) [(Tom Newitt)](https://fantasy.premierleague.com/entry/7063591/history)
+
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -28,6 +29,7 @@
 | Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Alexander-Arnold (75.0%) **1**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Cancelo (50.0%) **7**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] James (45.8%) **7**|
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (66.7%) **12**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (37.5%) **8**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Son (33.3%) **5**|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (75.0%) **2**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (45.8%) **13**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (25.0%) **2**|
+
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
@@ -36,6 +38,7 @@
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Dewsbury-Hall | 10| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/EdShardlow.png]] [Swissa Toney](https://fantasy.premierleague.com/entry/25712/event/1)| [Ed Shardlow](https://fantasy.premierleague.com/entry/25712/history)| **Leicester**: Drew to Brentford. **Dewsbury-Hall**: 72 Minutes, Goal, 3 Bonus |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Pope | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history)| **Newcastle**: Won 2-0 at home to Nott'm Forest. **Pope**: 90 Minutes, Clean Sheet |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Chelsea.png]] Koulibaly | 6| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BenRobins.png]] [Werner’s Originals](https://fantasy.premierleague.com/entry/6222079/event/1)| [Ben Robins](https://fantasy.premierleague.com/entry/6222079/history)| **Chelsea**: Won 0-1 away to Everton. **Koulibaly**: 74 Minutes, Clean Sheet |
+
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
@@ -66,5 +69,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/BrentonMottershead.png]] [Use the Kane my Son](https://fantasy.premierleague.com/entry/5315087/event/1) | [Brenton Mottershead](https://fantasy.premierleague.com/entry/5315087/history) | 33 | 7,530,300 | Antonio (2) | 2.8 | 12.7% | 
 
 
-Accurate as of 2022-08-09 16:49:33, (GW1)
+Accurate as of 2022-08-09 16:53:33, (GW1)
 

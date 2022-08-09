@@ -24,6 +24,7 @@
 **28.6%** [Netflix and Chilwell](https://fantasy.premierleague.com/entry/1055641/event/1) [(Jack Hodgkins)](https://fantasy.premierleague.com/entry/1055641/history)
 ### 🎓 Innovator (Least Template Team)
 **12.8%** [Haalandaise Sauce](https://fantasy.premierleague.com/entry/1560950/event/1) [(Toby Haworth)](https://fantasy.premierleague.com/entry/1560950/history)
+
 ## League Template:
 | Position | 1st | 2nd | 3rd |
 | --- | --- | --- | --- |
@@ -32,6 +33,7 @@
 | Defence | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Alexander-Arnold (90.9%) **1**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Cancelo (63.6%) **7**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Newcastle.png]] Trippier (50.0%) **7**|
 | Midfield | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Salah (77.3%) **12**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Martinelli (50.0%) **8**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Aston Villa.png]] Bailey (31.8%) **2**|
 | Forwards | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Arsenal.png]] Jesus (81.8%) **2**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Man City.png]] Haaland (68.2%) **13**| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Spurs.png]] Kane (22.7%) **2**|
+
 ## Killer Differentials:
 | Player | Points | Team | Manager | Summary |
 | --- | --- | --- | --- | --- |
@@ -40,6 +42,7 @@
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Vardy | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/AnthonyWilson.png]] [Enter Shaqiri](https://fantasy.premierleague.com/entry/5190376/event/1)| [Anthony Wilson](https://fantasy.premierleague.com/entry/5190376/history)| **Leicester**: Drew to Brentford. **Vardy**: 90 Minutes, Assist |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Leicester.png]] Maddison | 5| [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/RossHurley.png]] [yeah course](https://fantasy.premierleague.com/entry/1900986/event/1)| [Ross Hurley](https://fantasy.premierleague.com/entry/1900986/history)| **Leicester**: Drew to Brentford. **Maddison**: 90 Minutes, Assist |
 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/Liverpool.png]] Darwin | 18 (C) | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DavidSimpson.png]] [The Méïté Royals](https://fantasy.premierleague.com/entry/899258/event/1)| [David Simpson](https://fantasy.premierleague.com/entry/899258/history)| **Liverpool**: Drew to Fulham. **Darwin**: 39 Minutes, Goal, Assist, 1 Bonus |
+
 ## League Table:
 Is your team's kit the boring default? Design it [here](https://fantasy.premierleague.com/entry-update)
 | # | Team Name | Manager | GW1 Score | Rank | Captain (pts) | pts/fix | Avg. Player Selection | 
@@ -68,5 +71,5 @@ Is your team's kit the boring default? Design it [here](https://fantasy.premierl
 | 🥚 | [[https://github.com/mwinokan/FPL_GUI/blob/main/kits/DominicKnight.png]] [Sakaondeez](https://fantasy.premierleague.com/entry/4625148/event/1) | [Dominic Knight](https://fantasy.premierleague.com/entry/4625148/history) | 37 | 7,263,796 | Jesus (4) | 3.1 | 18.7% | 
 
 
-Accurate as of 2022-08-09 16:49:33, (GW1)
+Accurate as of 2022-08-09 16:53:33, (GW1)
 
